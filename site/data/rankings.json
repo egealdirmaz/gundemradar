@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-19T15:03:06Z",
+  "updatedAt": "2026-12-19T19:07:27Z",
   "periodHours": 24,
   "refreshHours": 6,
   "source": "google_news_rss",
   "coverage": "turkish_news",
   "sourceCaveat": "Google News RSS yedek veri; sonuçlar sınırlı olabilir, tam haber sayısı değildir.",
-  "countedPeople": 30,
+  "countedPeople": 28,
   "rankingMethod": "volume_plus_capped_growth",
   "discovery": "disabled_fixed_turkish_roster",
   "rosterMode": "fixed_50_turkish_people",
@@ -15,14 +15,14 @@
     {
       "name": "Acun Ilıcalı",
       "category": "Televizyoncu",
-      "count24h": 76,
-      "previous24h": 14,
-      "headline": "Herkes bu iddiayı konuşuyor: Acun Ilıcalı Fenerbahçe başkanlığı için düğmeye bastı - Sözcü Gazetesi",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEY5bEV4WHpQdWV1am0ydElpRzdyUnJ1M2ZVWVhQeDRORVlydUlhY3BlS1RZbHJSUEdVUWNLdjR1VjFKWGVWTmpSTlBYdVVjaVExaEJZZ284UWIwZVhMVVpQdnh3bEw5Z1JpSzJvS1RlNXQ2WE5KY0RYZDdiaEhaTVlwUzMzSnRlanVCWXNsS2R3WjJreHpZekpnOEZBeGZKbHFvXzJBYTBnZmd3YlNmZ1EtRFg?oc=5",
+      "count24h": 67,
+      "previous24h": 21,
+      "headline": "Hull City, Haaland’ı durduramadı! Acun Ilıcalı’nın takımı 5 hafta sonra mağlup oldu - Sözcü Gazetesi",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZW5rT3l1M1lORS0xdmI5TU5FdElJWHE2RVRwMFpGUnFxMFJmMkZJMUY2cHJaU29WRWdfZElvWHMzN21fczFEOHU1VEVVYnF3WUgzRnlBbGdfZ1h6MFNOWUl5Y2VoSTNXS3JIeXBBN09HRF9HWWJET1FsNGROc1doTWp5X3JVTzVpZDlBakxoMFJIUGtCSUFNSjVaZHl5YkJCLTdmdVZibDlSRFBXYlZSdFJ1R00?oc=5",
       "articles": [
         {
-          "title": "Herkes bu iddiayı konuşuyor: Acun Ilıcalı Fenerbahçe başkanlığı için düğmeye bastı - Sözcü Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEY5bEV4WHpQdWV1am0ydElpRzdyUnJ1M2ZVWVhQeDRORVlydUlhY3BlS1RZbHJSUEdVUWNLdjR1VjFKWGVWTmpSTlBYdVVjaVExaEJZZ284UWIwZVhMVVpQdnh3bEw5Z1JpSzJvS1RlNXQ2WE5KY0RYZDdiaEhaTVlwUzMzSnRlanVCWXNsS2R3WjJreHpZekpnOEZBeGZKbHFvXzJBYTBnZmd3YlNmZ1EtRFg?oc=5"
+          "title": "Hull City, Haaland’ı durduramadı! Acun Ilıcalı’nın takımı 5 hafta sonra mağlup oldu - Sözcü Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZW5rT3l1M1lORS0xdmI5TU5FdElJWHE2RVRwMFpGUnFxMFJmMkZJMUY2cHJaU29WRWdfZElvWHMzN21fczFEOHU1VEVVYnF3WUgzRnlBbGdfZ1h6MFNOWUl5Y2VoSTNXS3JIeXBBN09HRF9HWWJET1FsNGROc1doTWp5X3JVTzVpZDlBakxoMFJIUGtCSUFNSjVaZHl5YkJCLTdmdVZibDlSRFBXYlZSdFJ1R00?oc=5"
         },
         {
           "title": "Acun Ilıcalı'nın sahibi olduğu Hull City'den soruşturma açıklaması - Gazete Oksijen",
@@ -35,12 +35,8 @@
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 86.6,
+      "score": 73.56,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 34
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 31
@@ -76,6 +72,10 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 76
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 67
         }
       ],
       "previousRank": 1,
@@ -85,27 +85,27 @@
     {
       "name": "Türkan Şoray",
       "category": "Oyuncu",
-      "count24h": 38,
-      "previous24h": 2,
-      "headline": "Türkan Şoray'ın Trabzon'dan ayrılırken söylediği sözler duygulandırdı - 61SAAT",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVWtfb0FybVFBVFNCOVJrNHhEamdINl8yeGc4STllZ3Z6QWQxdEhadTNLVS1JMTBXRGJDTW1BWk90VVJTemg3YWpLbmk2VGxKVlBrQ3R6bHVlMWFVYndKRk5fX25mMGZlV29WTlpQOE5SZmRfZmt0SXEzaEZyU3dnSm8zR1JNazNzRUcwYjU1clg2Z3pO?oc=5",
+      "count24h": 62,
+      "previous24h": 7,
+      "headline": "TÜRKAN ŞORAY, KADIN YAŞAM VE İSTİHDAM MERKEZİ’Nİ ZİYARET ETTİ - Trabzon Büyükşehir Belediyesi",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1BOZzluWWNsMFVXcUJyeHdRVGNZbHpHM08zUkpydGJPYXFpQkp4RXFZMEJxVnF4YU9PSFh4blZFZnhNSGxJbUVpSFdIaDljV0NhdkVVajZwaHBmd0hBZFp5cVFhdnMzMVljdVlJQUlZMzlVZHVCX2xBd2xOOWhMWHJtem51Q2piTHB2ZzdPeXpFZzE2VzNXZVNJNnJNbmM?oc=5",
       "articles": [
         {
-          "title": "Türkan Şoray'ın Trabzon'dan ayrılırken söylediği sözler duygulandırdı - 61SAAT",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVWtfb0FybVFBVFNCOVJrNHhEamdINl8yeGc4STllZ3Z6QWQxdEhadTNLVS1JMTBXRGJDTW1BWk90VVJTemg3YWpLbmk2VGxKVlBrQ3R6bHVlMWFVYndKRk5fX25mMGZlV29WTlpQOE5SZmRfZmt0SXEzaEZyU3dnSm8zR1JNazNzRUcwYjU1clg2Z3pO?oc=5"
+          "title": "TÜRKAN ŞORAY, KADIN YAŞAM VE İSTİHDAM MERKEZİ’Nİ ZİYARET ETTİ - Trabzon Büyükşehir Belediyesi",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1BOZzluWWNsMFVXcUJyeHdRVGNZbHpHM08zUkpydGJPYXFpQkp4RXFZMEJxVnF4YU9PSFh4blZFZnhNSGxJbUVpSFdIaDljV0NhdkVVajZwaHBmd0hBZFp5cVFhdnMzMVljdVlJQUlZMzlVZHVCX2xBd2xOOWhMWHJtem51Q2piTHB2ZzdPeXpFZzE2VzNXZVNJNnJNbmM?oc=5"
         },
         {
-          "title": "Türkan Şoray \"Al Yazmalım\" kamyonu ile buluştu İhlas Haber Ajansı - İhlas Haber Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1ZxLVVBYzFZMktXZy13OHdoRHJuQUhXSFdBeTB6UFoyWjBkMkQ3UUZUT1lXZXV5Mk9EdHAtaE5NWVRRWTZoVHB2OEVTV0RETnVCMXhJSmVvLXQ4QTRlYUR4UGxiakNoVW9fOEpHVHJfWWZEaWVMYXNXdWdEdlRBVWVzc3N5cEcwMjcybzlLaHQwdUFCX1E3OFd0NA?oc=5"
+          "title": "Türkan Şoray, 'Al Yazmalım' kamyonuyla buluştu - Sözcü Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQclhMeGdURTBoWnQ4ckstT191ZHRNamRYdlp2VDNTQXctWWJBSksyMHFOOEpMZ2F3cmh4V1NmS2s3THVsSDZuRXNMZDhiTjZlbjQwMGNfUWo0UE1RcTlxaVZmdWNvTlVzWjJJdWlLWXFFc21xY0x2SHNvc0NzdnBHQU5n0gGHAUFVX3lxTE1HUHZlODNpNmRSNFE2U0l4UVVJbkE5MGV3YjdnSmo1T0xuMjNmM0xrVzBGMVFfX2FHTUszMVBUOXRsNkZBYXhkdU9iVFF2czdwTXU5ZVZVaEUwWWJ5anNpalBseE5hMmxQYVVVOUpjZVJMYk1wQVhDdFltdVRsQ2NNb21CeDRybw?oc=5"
         },
         {
-          "title": "Türkan Şoray’dan 'Dönüş' itirafı: Kadir İnanır desteğini ve setteki tepkileri anlattı - A Haber",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbDY1QlJya1B3dUZ3ZmdvSEpWeGxQdWJCQ0JVTWJyeGs4bGRkSnpzNWlPcTZmd0FvTFR3Mlpvc0EydUZweXRWLU93ZzU4M0pCOU93THJlVFMtdnhRbzU2U1MwUGRjbE51VWJOWExtZWdEXzM5NlZ2UjU2ZEY4ZGRzeFhld1gwRWljUzdSQzBRbkVBaVU0Q1E?oc=5"
+          "title": "Türkan Şoray, filmlerde giydiği kostümlerin benzerlerinin yer aldığı sergiyi gezdi - DHA | Demirören Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa3Y2Z29ReHg4TXlZaDNqTEpXWUhBM0NmTFZWTENPYWtVdVlJZTVGbWZac0c3T1NuRW9WNk5VaW5jOXU3bVBTTUhYVHFFN2hmRTFXbm8wQkN5STlpNk52ZXBLbjkyQlFnQXN6aGFrd25QSE4xY0FvV3ZTU3VGVVB3eW1OUEZjT2xBWnM5aElycUthTWg3dTZNUUtFazhGNjdjUVJkT1k2V1dMR21LREd6NjlZMEN6Ujc4dzVMV2k0eVA2ci1MS1dr0gHHAUFVX3lxTFBrdjZnb1F4eDhNeVloM2pMSldZSEEzQ2ZMVlZMQ09ha1V1WUllNUZtZlpzRzdPU25Fb1Y2TlVpbmM5dTdtUFNNSFhUcUU3aGZFMVdubzBCQ3lJOWk2TnZlcEtuOTJCUWdBc3poYWt3blBITjFjQW9XdlNTdUZVUHd5bU5QRmNPbEFaczloSXJxS2FNaDd1Nk1RS0VrOEY2N2NRUmRPWTZXV0xHbUtER3o2OVkwQ3pSNzh3NUxXaTR5UDZyLUxLV2s?oc=5"
         }
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 44.63,
+      "score": 72.26,
       "history": [
         {
           "at": "2026-12-18T19:46:15Z",
@@ -122,17 +122,21 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 38
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 62
         }
       ],
-      "previousRank": 7,
+      "previousRank": 2,
       "rank": 2,
-      "indexScore": 51.5
+      "indexScore": 98.2
     },
     {
       "name": "Alperen Şengün",
       "category": "Sporcu",
-      "count24h": 37,
-      "previous24h": 1,
+      "count24h": 38,
+      "previous24h": 2,
       "headline": "ALPEREN ŞENGÜN'E SKANDAL FAUL! Bilerek sakatlıyorlardı, takım arkadaşları deliye döndü - Fanatik",
       "headlineUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTVNJdGloR3owRDJMRDh2NE4xLXFadnFHYWVRLTFTRF9zVnJGZklFeTk4cmp0ZjBQa0drcllGbk1ENk9vYmNzaXdnUWRqenJ4S1Uwb0xrQmRTWlVVb2hsYlZoa1hnTEJvSzYxb2xtbXhNMkhlbVBuRVVCSmtINU40TFVRWnhpU3lOSC1FVUN4MURudnRwcHBEWWs4a01WaXM3Y3FFWk1lNDZ5bnRLUkdFUXFWMVJoTjhwa0d1dm5VWjF0cXk5dEtrTWl1WnhNTXpVMHRqSWJGejVkQk11Y0twTXdhaktieDg?oc=5",
       "articles": [
@@ -151,12 +155,8 @@
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 43.92,
+      "score": 44.63,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 25
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 6
@@ -192,17 +192,21 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 37
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 38
         }
       ],
       "previousRank": 3,
       "rank": 3,
-      "indexScore": 50.7
+      "indexScore": 60.7
     },
     {
       "name": "Arda Güler",
       "category": "Sporcu",
-      "count24h": 28,
-      "previous24h": 56,
+      "count24h": 31,
+      "previous24h": 53,
       "headline": "Mourinho'dan Vinicius Junior sorusuna Arda Güler yanıtı: 'İkisi de oynarsa...' - Cumhuriyet",
       "headlineUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTVLSHVRMG14OXNzeE9ndlhhbGVDV2NKaXVublNLb3dfSjNIcmZpRWtzbFBKdTJycXM2cjF3QmtEN3QtOHZBd0hwU3RYLUxnZzZCZ01IOGVob0o1SFhDTWI4WHR6V2tUbmhaWEl5bjRYVVQxUFlMcDBFcGxHVWM4MEtlbUd3NW9qSF9RX3F6d1pnb1hVN2tlRktYZ3JKYVdkcGxKT1g4ZVVFWnprSVNBZDgzN1ctQQ?oc=5",
       "articles": [
@@ -215,18 +219,14 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONUhTd0gxZEJJNEpscEdQSGF3ZXFrNWo1NUFJM0NrdkxSNUs2VWNHSC1zMkdReTJLOFNGQTdpS0lKUXhmckJURmg0OFhyeS1DTjlFbUlCaHUwRWwxektIS3YyOHo5UWh1OE5TS1FaQ0hYR3lsdW5oeHFmZURFd0I4ZW8zYm1ZNnRscXlxZG9vQk1KaVFLQ053UFRqY2o0V2RIdklMUnpNd1A4U1VmQzhQVVJCOU5pSl9fMzR5dF8zZWdPRGhnRjZPZ1l0U0Y4MDhkMUdRSA?oc=5"
         },
         {
-          "title": "Mourinho’dan Arda Güler itirafı: ’Real Madrid’de işler böyle’ - Yeni Asır",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZV8zMlp0T2NISF9ORnJOYVlvM2dLUEstaWlMNC1JbGUxYTBpZFdCMl9wYVdXeEV3aDlkblRJNW9xcWZZQ0gwQlVBLTE0TTNpdDc2S1VyM21LYlFEVkI5dkZOWm9fN21aMWhzTElnTEw5Y21hTE8zS1pKUXFpYXQwcFVIVW9WMVNmdHV1ZHJLdHpldER6MW85by1maC1tR1dYWEE?oc=5"
+          "title": "Jose Mourinho’dan Arda Güler örneği! ‘Neden oynamıyor diye soracaksınız’ - Sabah",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFljOEU2TjFGTVg1ZDFtcnRNVFlDZlRXd2sxOXBFeDN0aWN5TFFDb0F3WjRHNUp6dGtkVWNxMXQxU0ZzYUoxYTY1V1Y1VmVRT1huUGdmRzdtTGI4M05GS2pfd2YyXzkwbXp5SFZBV2xzRk9RbFo1SGRBQS01VXNRMHN1ZldMcmM5Y2hyN21hTVMxWXpqcXJKdjV2UENDckJhWGRfVmxMZTE2cGFDcHk4YdIBswFBVV95cUxNNkpQYnMydWtfTTgybWdwaWNsczRlSHN4Z0pQTVZKdzg3M0dWRTd3aTRIV2I1RnBkVWVabEVzNjlIV2tBb08wemJ2MVNYQ004Rm95RWRoSWg0Y2NLSU4xR0YzZ2lYQjYyalJVRGtySUlMVGFmSmw1Y2ZwTVo3Z3R2RHh1bllSN1BQVE5CR1BXUVBJS3NlRHB5OW1YdUI0eXhELTl4OFNBTmJZWWEyY2FQNXFJaw?oc=5"
         }
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 28.0,
+      "score": 31.0,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 64
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 31
@@ -262,17 +262,21 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 28
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 31
         }
       ],
-      "previousRank": 6,
+      "previousRank": 4,
       "rank": 4,
-      "indexScore": 32.3
+      "indexScore": 42.1
     },
     {
       "name": "Kerem Aktürkoğlu",
       "category": "Sporcu",
-      "count24h": 26,
-      "previous24h": 41,
+      "count24h": 28,
+      "previous24h": 38,
       "headline": "İlker Yağcıoğlu'ndan Kerem Aktürkoğlu'na sert sözler: 'Hala kapris halindeyse...' - Cumhuriyet",
       "headlineUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGlZT0VyZ19MOXltRG9rOU9ET1dQSUVLQ2c0Sy1nbDFCTGlhSTFnTHVMcEhZbUNOU1VOOVBxSEl1Sko4MmI3eGhwajNkM1JDWkNfOTNfb1hHUm8xVzFZdWxQTUw0N2pWTGQ4azFlXzRyblJrNkdvb0Z2RUtHTktJSVdwZ05YS3F5WW5HdFJkUDNJai14WUZMMDhqY1pqZGtjUEtzVmJpMnpNekZQUl84dDVFU3M2Tk1TQ3c?oc=5",
       "articles": [
@@ -281,8 +285,8 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGlZT0VyZ19MOXltRG9rOU9ET1dQSUVLQ2c0Sy1nbDFCTGlhSTFnTHVMcEhZbUNOU1VOOVBxSEl1Sko4MmI3eGhwajNkM1JDWkNfOTNfb1hHUm8xVzFZdWxQTUw0N2pWTGQ4azFlXzRyblJrNkdvb0Z2RUtHTktJSVdwZ05YS3F5WW5HdFJkUDNJai14WUZMMDhqY1pqZGtjUEtzVmJpMnpNekZQUl84dDVFU3M2Tk1TQ3c?oc=5"
         },
         {
-          "title": "Fenerbahçe tribünlerinden Kerem Aktürkoğlu'na tepki! Maçta yuhalandı - Fenerbahçe - Spor Haberleri - Milliyet",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekRDbjJpLVU1VThLZFlyYTRodU81NmYyQjNKeHVkZ2RvczVkd1JWOGU2aGlGcnVGbXlXTDQ3T2xQNk4xSGVVWExMVXNNYmlnUTJnbkZHTnkxeEd2bVQyMGcwYTVmUUxLek13MXAwSDc2MGoyVjdFS2Y0MjZCeWlzT1lOWVhNNHNTbWdqaHo4Qm5OWWZmMFlWSlNUamhTbzliSXowenRpNnlvVEpjS2c?oc=5"
+          "title": "Fenerbahçe tribünlerinden yönetime istifa çağrısı! Kerem Aktürkoğlu ıslıklandı - Fenerbahçe - Spor Haberleri - Milliyet",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ01Hc0ItcFlKbXBmeXBZdTZCeC0wR25KSEdpREJuMG9Uby0ybjZRMVZFV1BLTncwVFUtNEFNYjlocnFxSER4MlpkZ1RQQVJXNG93SDVPYllYWTJvbmJISC1BaHZXci1Fek15aWpVc0x2REMxNDZwZDM1Z1piZ2dzWVc5MGZ3UUlYZ2RkMXg1dFJqSW5NUzMyd0FQeGJzanMyZmdvdGZTYU5nNmV4Q1hHYlRrNHFrNG81b1Nseg?oc=5"
         },
         {
           "title": "İlker Yağcıoplu'ndan Kerem Aktürkoğlu isyanı! \"Fenerbahçe forması bu kadar ucuz mu ya!\" - Fotospor",
@@ -291,12 +295,8 @@
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 26.0,
+      "score": 28.0,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 53
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 55
@@ -332,41 +332,41 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 26
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 28
         }
       ],
-      "previousRank": 4,
+      "previousRank": 5,
       "rank": 5,
-      "indexScore": 30.0
+      "indexScore": 38.1
     },
     {
       "name": "Kenan Yıldız",
       "category": "Sporcu",
-      "count24h": 19,
+      "count24h": 25,
       "previous24h": 6,
-      "headline": "Juventus'a Kenan Yıldız'dan bir şok daha! Kritik maç öncesi... - Haber Global",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3Y5TGI2ZG1MY082TktMMGxsMlU2NGx6WVlXR1l0RVZsc3l6NUlYb1U1U2JGdWY5WElLU3pUbnNrN2VIeENXMXgyeUZXMndMQjJ3WmwzelN5QWhtS0xwOUZ3azBicUF5cVZMLWk1NThSMHhHRlZIUUZOTDZva2o5TEc4cllrTDc5MjJYMlhKRGZzNGRQX21j?oc=5",
+      "headline": "Roma maçı öncesi Kenan Yıldız'dan Juventus'a kötü haber - Cumhuriyet",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnl2Qmphd1BZVGFOb1Z6S0c4YWZxRTRhNWxXLWktdmd1cmRnLWVuelNYdmg0Nnp1WUdqX25zYXhKRzg2WkZNZVJPUFgtMW13YjZZRlJUNjVpR0VEYVU0MVljXzV5VGhFMTRpbGR5RDZtZDQtZmYzRWZfbUd5WHE1VUU3X0xnVk9WU0p1WjExSFdLWWx6M0NzYktaQzEwSnc?oc=5",
       "articles": [
-        {
-          "title": "Juventus'a Kenan Yıldız'dan bir şok daha! Kritik maç öncesi... - Haber Global",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3Y5TGI2ZG1MY082TktMMGxsMlU2NGx6WVlXR1l0RVZsc3l6NUlYb1U1U2JGdWY5WElLU3pUbnNrN2VIeENXMXgyeUZXMndMQjJ3WmwzelN5QWhtS0xwOUZ3azBicUF5cVZMLWk1NThSMHhHRlZIUUZOTDZva2o5TEc4cllrTDc5MjJYMlhKRGZzNGRQX21j?oc=5"
-        },
         {
           "title": "Roma maçı öncesi Kenan Yıldız'dan Juventus'a kötü haber - Cumhuriyet",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnl2Qmphd1BZVGFOb1Z6S0c4YWZxRTRhNWxXLWktdmd1cmRnLWVuelNYdmg0Nnp1WUdqX25zYXhKRzg2WkZNZVJPUFgtMW13YjZZRlJUNjVpR0VEYVU0MVljXzV5VGhFMTRpbGR5RDZtZDQtZmYzRWZfbUd5WHE1VUU3X0xnVk9WU0p1WjExSFdLWWx6M0NzYktaQzEwSnc?oc=5"
         },
         {
-          "title": "3,5 ay sonra dönmüştü! Kenan Yıldız'dan kötü haber - Son Dakika",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzZnMGNjdVk1MldGNm41UE1DRjZTUkdGeWFMVTd2SVk1NmFnOWZTN2Jldnkwbmd6ZTJ6dHlWYUowWEdlelU2Smh2Q2N4WURSelNrLW15eC1JUEl1Yi1oS2pac0pndVZNaDdzWWhMTHlIc29mWml6OGlydDd6SDFLLWw1US1RSTVYczZoNWZEaVpnUzByZFFoR2t30gGYAUFVX3lxTE9nX1N2SGxGeUhpZUZYZmg4cDZ5c01xSVJsV3NFSm02UEkzbi0xMHhraXlpc3ZtVkw1MmdhcFlKRDFzcTJHLXM4bEFXcEVQS2JuS3ZCZ2VpR3NhaUVLWUxPYlN3V3l1dEZVeng1dWxCYzd4aU5NcnNkUDBrNUVrdUVlRWNLMF9jNVQzQXIxZkVLNjF6ZFZGQXJT?oc=5"
+          "title": "Juventus'a Kenan Yıldız'dan bir şok daha! Kritik maç öncesi... - Haber Global",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3Y5TGI2ZG1MY082TktMMGxsMlU2NGx6WVlXR1l0RVZsc3l6NUlYb1U1U2JGdWY5WElLU3pUbnNrN2VIeENXMXgyeUZXMndMQjJ3WmwzelN5QWhtS0xwOUZ3azBicUF5cVZMLWk1NThSMHhHRlZIUUZOTDZva2o5TEc4cllrTDc5MjJYMlhKRGZzNGRQX21j?oc=5"
+        },
+        {
+          "title": "Juventus'a Kenan Yıldız şoku: Kadroya alınmadı - Odatv",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaWNhRVRDdFZpbEViaXhab1g4NEQ3cTJ0Rl9GdXFWenk5N3pIbjlzRm1wdlYxRzV5VG94b1FpREZqTFlvb1dQU2YzRFZOOEo2aDFiemxFRlNUelVYeTNsTVZFM201Ny1kQWtRZ2NYX1dKUUYyVnJMWUVKblBOeDZRNEg2RGk1MFRL?oc=5"
         }
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 20.43,
+      "score": 27.41,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 13
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 1
@@ -402,41 +402,215 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 19
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 25
+        }
+      ],
+      "previousRank": 6,
+      "rank": 6,
+      "indexScore": 37.3
+    },
+    {
+      "name": "Özcan Deniz",
+      "category": "Oyuncu",
+      "count24h": 17,
+      "previous24h": 0,
+      "headline": "Özcan Deniz'den çarpıcı itiraf: Her şeyimi kaybettim - Son Dakika",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWVrTmljaW9YLWpGWnJMVXpDbjUtZUpEOE52WGtNUXo0Z0hfMHV4SFB3c0JkN3hBMkFVd3F5dkRwcnYzNHRKeU41b2V1YUtVZmQ0WTJKMXNWcWpKQmRpdDFYMnc0Q2RxUWxXTXdMV0tXaFdQd291LXhpdlU1cGQtN2ZmYXFlX0lsVnp5ZmRxcW5XbEZTMzJ2QmRpTGxma2fSAZwBQVVfeXFMT3BDcXlLd0F6aHpYVmJVY0RpTk5vdVI5WVdfaUMybm9OVGJyM2hrNWJ2TDZpcFJiVUViYk1PSlpQSE56a2hNSjFRZ21xQlpPSmVvZEgyZXByRVhqNDBkYW43aUdhZU4zTU5GXzQxdHI0X1hyUGdGcGw1RmNwQTY0V2F6OWM2bHZFSFg4b1ZCTUdEVFNCUjVEZkUyX2k1?oc=5",
+      "articles": [
+        {
+          "title": "Özcan Deniz'den çarpıcı itiraf: Her şeyimi kaybettim - Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWVrTmljaW9YLWpGWnJMVXpDbjUtZUpEOE52WGtNUXo0Z0hfMHV4SFB3c0JkN3hBMkFVd3F5dkRwcnYzNHRKeU41b2V1YUtVZmQ0WTJKMXNWcWpKQmRpdDFYMnc0Q2RxUWxXTXdMV0tXaFdQd291LXhpdlU1cGQtN2ZmYXFlX0lsVnp5ZmRxcW5XbEZTMzJ2QmRpTGxma2fSAZwBQVVfeXFMT3BDcXlLd0F6aHpYVmJVY0RpTk5vdVI5WVdfaUMybm9OVGJyM2hrNWJ2TDZpcFJiVUViYk1PSlpQSE56a2hNSjFRZ21xQlpPSmVvZEgyZXByRVhqNDBkYW43aUdhZU4zTU5GXzQxdHI0X1hyUGdGcGw1RmNwQTY0V2F6OWM2bHZFSFg4b1ZCTUdEVFNCUjVEZkUyX2k1?oc=5"
+        },
+        {
+          "title": "Özcan Deniz... “BİLMEDİĞİM BİR BORÇ BATAĞININ İÇİNDEYİM!” - Magazin Kolik",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUE1QVldyU0FiV2hGOWxJQlRXRXJaVG5IdEFlNlBiTGZ1WG9KNFBhZy02LW43MEVrM2NRVThwQ3Z6SWwwTUhMeDBqYWxZdVdTcVozN0RzUUlPOUFvbEZ2TS1PUy1Odno0Vk5WNDR1SXJ4M0ZkTFJvYVBDOVRoRGhRZndLYVJLMElQcVFVRy01c05TMmpCOExF0gGnAUFVX3lxTE5xaS0xQklaa01HRWJWdWhJT2ExT1pIWVhnclpVTlFJcVptMGpMTUZCMnZhSHBuX1B0R3VBR3R1R3c2d3htZVZCOEhBcDMwaE5IVHhEdF9OWU5TWmc5enR6bUsyZXVNVDM4MnpMM1JQdW1BTjMyNEpodVZFX2lEclhZYXp6ZS16N3ZoeGc3cWVSQmp3WWdVYmxXM2duV0xZUGVDbTlqQTd3?oc=5"
+        },
+        {
+          "title": "Özcan Deniz: 30 yıllık birikimimi sıfırladım - Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDdKUTkxZ0ZmMlNKMXI4cDdGMGZsSEQ0YlVGTFh1V055cm5Qa1dyYVpJUklPSkNUU1BjMVNnY18wZ1ZPeExKLUFTazM1T2h6U0M0YnhibC1YN21WSVFJVEQ4TGt3emJ4ZzhIbEdFcU40QjVXN2V4cWJlaGpjQmgtYk9FbUV3R3R0MG56eC0tcldJdFBW?oc=5"
+        }
+      ],
+      "discovered": false,
+      "googleTrending": false,
+      "score": 19.42,
+      "history": [
+        {
+          "at": "2026-12-19T09:15:43Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-19T15:03:06Z",
+          "count": 4
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 17
         }
       ],
       "previousRank": 12,
-      "rank": 6,
-      "indexScore": 23.6
+      "rank": 7,
+      "indexScore": 26.4
+    },
+    {
+      "name": "Uğurcan Çakır",
+      "category": "Sporcu",
+      "count24h": 17,
+      "previous24h": 1,
+      "headline": "Uğurcan Çakır: \"İlk yarıyı iyi geçirdiğimizi düşünüyorum\" - GALATASARAY.ORG",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZwbFpsX2hlbnZJazczSklRR1IwTnFZMUlGZk1rTTRIOExDMXliLTAtdWZNN19RZnVUbHhnLW9ja3J0UXVLdEltYmdKWDNuMkNUOXB6d2J4d0NoclltQmdSWnFLN2pQRVFycnVKanNZa0R5SzB4THZwV3BYY19ncWNYRTdoMVhybjVCUmtOSFVUMUpKRGxxOU05eFRaVThERTBn?oc=5",
+      "articles": [
+        {
+          "title": "Uğurcan Çakır: \"İlk yarıyı iyi geçirdiğimizi düşünüyorum\" - GALATASARAY.ORG",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZwbFpsX2hlbnZJazczSklRR1IwTnFZMUlGZk1rTTRIOExDMXliLTAtdWZNN19RZnVUbHhnLW9ja3J0UXVLdEltYmdKWDNuMkNUOXB6d2J4d0NoclltQmdSWnFLN2pQRVFycnVKanNZa0R5SzB4THZwV3BYY19ncWNYRTdoMVhybjVCUmtOSFVUMUpKRGxxOU05eFRaVThERTBn?oc=5"
+        },
+        {
+          "title": "Galatasaraylı Uğurcan Çakır: Analizde kullanacakları yeri göstermişlerdi, çalıştığımız yerden gol yedik - Fanatik",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbG5BeHlQRFd3Y1dkSVdjZExIdFM4a0doRlhhRzJSanVKajhyRWh0Q1BkeXVjcUJHUVQ0UXdnQjZWZHF1ZGVoWExOX3NDa0xIU29iMFJ2dHY2SnJnR3JkTmdYbXJYQllldF9fZlQwQW9qclhIRDBERzZPdmV6NHpuN1Z5a3h5YzN1MGl4bWlNQ0Y2eWpxRGZJNllNbmxpM0l2WVVQT1UzdFRvdTJRQ3laOXFLYlNHNkh2UERFeTgxcnVtMHR4QmpJaUhuMHFhTEwtSW9zUUVBQlpkUTZ1T1hldzRFUjY?oc=5"
+        },
+        {
+          "title": "Uğurcan Çakır dan çizgide müthiş kurtarış - beinsports.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ieklGLTREeVFsZ0pZRURUZDRlT1ZXbVc1Y0s4TWNXXzE3QjJHUWdYMGxJOFVQNlRvM19YQU5rZXNoRkplMFE2WXpXR291QUFDYUlXQ3U1aHVFdG1uVmlNNVBrSlpIc2c5VUZQNHBrUHdIWnNHSXBsZnBTc2rSAYQBQVVfeXFMTWNNUF8xbExGZWk1U1lxdVd3X0xhRVRwQ2xweU8wVFRTZUV3UGFFUWNocV9faEhlUWtYSlRHTkhTT0lqZ3Jhd3pLemRkQTFRbUxkd0tscmFZN3E1R1Atcy1WWVF5eXhTV1Z1V2huUFRIU21uZThTZnMxVTBLanUxZ0RWeWVh?oc=5"
+        }
+      ],
+      "discovered": false,
+      "googleTrending": false,
+      "score": 19.12,
+      "history": [
+        {
+          "at": "2026-12-17T19:45:25Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-18T00:37:43Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-18T09:39:34Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-18T19:46:15Z",
+          "count": 2
+        },
+        {
+          "at": "2026-12-19T00:31:26Z",
+          "count": 2
+        },
+        {
+          "at": "2026-12-19T09:15:43Z",
+          "count": 7
+        },
+        {
+          "at": "2026-12-19T15:03:06Z",
+          "count": 9
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 17
+        }
+      ],
+      "previousRank": 11,
+      "rank": 8,
+      "indexScore": 26.0
+    },
+    {
+      "name": "Hande Erçel",
+      "category": "Oyuncu",
+      "count24h": 14,
+      "previous24h": 4,
+      "headline": "İç ısıtan kare! Hande Erçel, minik yeğeni Maris'le hasret giderdi - Milliyet",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlpDWlgxc0IxOHRwNXQyVmllTlMzVkk1NlhBa0tmSjFLczBqcXI5dnlmZno4MGtILWxIcFlaQTk0V3JTOEdSejh2bHE2cjJvaVZoRTIwR0JTalBqemUzZmV0VmZNT1QtNElISlJfVmJSVFpBRnp3Q3RsNGpjT1NSNlVEYUJWUGRENGJkbkJURnVTdFRYbEI1bmdfNkg4aEhkbktHVkNkeVBvQUZqQ2xtODM4OA?oc=5",
+      "articles": [
+        {
+          "title": "İç ısıtan kare! Hande Erçel, minik yeğeni Maris'le hasret giderdi - Milliyet",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlpDWlgxc0IxOHRwNXQyVmllTlMzVkk1NlhBa0tmSjFLczBqcXI5dnlmZno4MGtILWxIcFlaQTk0V3JTOEdSejh2bHE2cjJvaVZoRTIwR0JTalBqemUzZmV0VmZNT1QtNElISlJfVmJSVFpBRnp3Q3RsNGpjT1NSNlVEYUJWUGRENGJkbkJURnVTdFRYbEI1bmdfNkg4aEhkbktHVkNkeVBvQUZqQ2xtODM4OA?oc=5"
+        },
+        {
+          "title": "Hande Erçel'in teyzelik mesaisi! Minik yeğeniyle yeni paylaşımı kalpleri ısıttı... - Galeri - Trend Magazin - Sabah",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUp5OFh1dHYxQVBfZ000MEtZbTM3NEpkak5KYXN4WUxLU2tkcWt2NFpsMF9UbmtTOERidEVsUVEwb1RmYXpuSUFyaFNmbWVBQ3BLY0N6bmlrblJWd29wVEVBZmw4R0NzQjFSQTMtcmc4cHppdEQ2cFNWcnVtWHVVclhGLU1lNXJHcVVrRTRLMWxQdDNOUEQxOVBRZTJZR0RELUxtYUZqSm5XMEFLR2FIa0h3YXFMQjB4eWFOT3pVMnM?oc=5"
+        },
+        {
+          "title": "Hande Erçel kimdir, neden gündemde? - Yeni Alanya",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbzR4c3NpODhSSW1CYzcwc1BOdnpvTEhtNXBPdTBCN1RFZUlKaDl6Qnl3ODRDUm1hNU1CcUZWOUJ1WnkyUGlBNmNxVGNkem1LRDVmZkNER2plVE1rMm5yTG1rOUpWcVpGX1JTQQ?oc=5"
+        }
+      ],
+      "discovered": false,
+      "googleTrending": false,
+      "score": 15.01,
+      "history": [
+        {
+          "at": "2026-12-16T22:38:49Z",
+          "count": 13
+        },
+        {
+          "at": "2026-12-17T09:54:18Z",
+          "count": 18
+        },
+        {
+          "at": "2026-12-17T19:45:25Z",
+          "count": 16
+        },
+        {
+          "at": "2026-12-18T00:37:43Z",
+          "count": 15
+        },
+        {
+          "at": "2026-12-18T09:39:34Z",
+          "count": 9
+        },
+        {
+          "at": "2026-12-18T19:46:15Z",
+          "count": 3
+        },
+        {
+          "at": "2026-12-19T00:31:26Z",
+          "count": 3
+        },
+        {
+          "at": "2026-12-19T09:15:43Z",
+          "count": 9
+        },
+        {
+          "at": "2026-12-19T15:03:06Z",
+          "count": 11
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 14
+        }
+      ],
+      "previousRank": 10,
+      "rank": 9,
+      "indexScore": 20.4
     },
     {
       "name": "Kıvanç Tatlıtuğ",
       "category": "Oyuncu",
-      "count24h": 17,
-      "previous24h": 39,
-      "headline": "Kıvanç Tatlıtuğ'un farklı tutkusu ortaya çıktı! Değeri 4 milyon TL - Son Dakika",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEgybGdtNUZqdG91V3JxVFFxRU1PWGJCUU55SUxPVDUtdk04ZW5TMEZHMDZUcmdXbXowNVJXenZZYVNYa0ZFQ25oWnFQQzZPeWdfYkFRN1dUQVI3TlNiLTJNVmtib2FtOXpTblgzRDVzSDlNYkNIaU5hdWNrTXRRVHNkalZRQVM0cHZYdDhyZWx6V28tZko4b0dVUdIBlgFBVV95cUxNNU5aR3JYRzRNOHQ2Zk1PeHpETk15VUllYjhHcEMtQlZqX0huQTF3OUNCb1VoWFpma3RDaXhETVhSZnNKN2gxNzFaa0N3VW5rTEpQQzAtMF9pR2QyTHhUbDNsOEI3a3o4THVqVDlLRjhUY0Z3bzFvVGRMTTQyVDJ3NThwaTZVdEJISTM1Q3BrVzhxT3VhU1E?oc=5",
+      "count24h": 14,
+      "previous24h": 42,
+      "headline": "Kıvanç Tatlıtuğ'un farklı tutkusu ortaya çıktı! Değeri 4 milyon TL - Haberler",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMWNaMGl1dU1tRHV5aHIxOUpMc3hUQ2huOFpKR2NBX25mTVAzalpGbEFBQjFuMG9XdVpudXpfTHdpN0dibWExMnlFVUZZSVZuQkFCZklrX1dsT1pNQkg1bGd3Q2pYZ0RveVNwWkNIRVF1cldFSENNeVlWYk1ULXRYX3BTcWNqRFRyVHNvZEJrX3dVaGE1Xy00VmQ2ONIBlgFBVV95cUxOOGlZOVhzclNWbzVNRl83RHlwYkFab3F5OWZNZGx2V3gzbm1ZX0ZNbWFWQzdCdEtiSVZSSVdZbWExdW83a2t1NGRKX0pITzV5VXhVc01aX0xmNDQ0NGw2NEdRTHR6MTRMZE5zVTJ4Um5uZllieTRlM1BqbVQyaUJiOFBsU3lIUklLTGJ2TUphd3B2VmNkOHc?oc=5",
       "articles": [
         {
-          "title": "Kıvanç Tatlıtuğ'un farklı tutkusu ortaya çıktı! Değeri 4 milyon TL - Son Dakika",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEgybGdtNUZqdG91V3JxVFFxRU1PWGJCUU55SUxPVDUtdk04ZW5TMEZHMDZUcmdXbXowNVJXenZZYVNYa0ZFQ25oWnFQQzZPeWdfYkFRN1dUQVI3TlNiLTJNVmtib2FtOXpTblgzRDVzSDlNYkNIaU5hdWNrTXRRVHNkalZRQVM0cHZYdDhyZWx6V28tZko4b0dVUdIBlgFBVV95cUxNNU5aR3JYRzRNOHQ2Zk1PeHpETk15VUllYjhHcEMtQlZqX0huQTF3OUNCb1VoWFpma3RDaXhETVhSZnNKN2gxNzFaa0N3VW5rTEpQQzAtMF9pR2QyTHhUbDNsOEI3a3o4THVqVDlLRjhUY0Z3bzFvVGRMTTQyVDJ3NThwaTZVdEJISTM1Q3BrVzhxT3VhU1E?oc=5"
+          "title": "Kıvanç Tatlıtuğ'un farklı tutkusu ortaya çıktı! Değeri 4 milyon TL - Haberler",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMWNaMGl1dU1tRHV5aHIxOUpMc3hUQ2huOFpKR2NBX25mTVAzalpGbEFBQjFuMG9XdVpudXpfTHdpN0dibWExMnlFVUZZSVZuQkFCZklrX1dsT1pNQkg1bGd3Q2pYZ0RveVNwWkNIRVF1cldFSENNeVlWYk1ULXRYX3BTcWNqRFRyVHNvZEJrX3dVaGE1Xy00VmQ2ONIBlgFBVV95cUxOOGlZOVhzclNWbzVNRl83RHlwYkFab3F5OWZNZGx2V3gzbm1ZX0ZNbWFWQzdCdEtiSVZSSVdZbWExdW83a2t1NGRKX0pITzV5VXhVc01aX0xmNDQ0NGw2NEdRTHR6MTRMZE5zVTJ4Um5uZllieTRlM1BqbVQyaUJiOFBsU3lIUklLTGJ2TUphd3B2VmNkOHc?oc=5"
         },
         {
           "title": "Kıvanç Tatlıtuğ'un milyonluk tutkusu ortaya çıktı! Kutlamaya 4 milyon TL'lik motosikletiyle geldi - Bursada Bugün",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONjdIS2xWU0FVaUJ2ZWljaS11dU54RFRUakNNRjZjYVphdUQtWDNxeFR0dndBUDRZeGdPYkZwWk1vUU5OQVFNTjZmLWs4cHN2UWhmc01VQk1tbXBJazJjMU9Zek51X2tDeXE5M2xpS0plY2xtS3A4X1pjWnNvOU9POW5xN19YX1Z6bHpEeFlmRzVsdDZTTEhsY1l0UEpzbFFnT2FKVlNFbXdRQ3VVaF9GR2F1U25YanU4UHVsNXJ0cHF3SFRQZU5jOFMzdVpMbHdWMXNhT0gwRXlDQ2x10gHfAUFVX3lxTE5oWml0WWdGd25IM1ZZSFRIUXZCcnJOTF9ZRXg3R1p4bGlnNnZTRS1OWFRpVzFGMElqelZkenlmcDhkMmNqU0dJSTRVSkl6R1pUY0NXWUkwcE5kRXBGT0xNM0phNDlEdVVOWjhTbDN6aXZXYlA5SldKV3hCZHRlSkN3TUhmVktzQ0xkQThldTZGUW12TFEwaFNxcmcxdDBQeFVGcE5JVUMyLTVsX2VtVG85NGZDT05kcEdYM2tQNVM5dnJSWnZhU1J2RzZRTWc3NThXU2hFTzJRQ0FNck9NZzA?oc=5"
         },
         {
-          "title": "Serenay Sarıkaya'nın göbek şovu geceye damga vurdu! Kıvanç Tatlıtuğ ile aynı partide buluştu - CNN Türk",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ04xWDhkYnFiZTBfbUNJRFd0bUZxa2ppVUZUNldSeGhTVDExcjRFai1Dcm9tQzFhbUJiaGJnS0EzaGhiZ3FQV1FkX0k2Rnp3TnhHVTNXYlJIZlNPYzFFV2VZclZQRWN6V094Y2QzWEoyQjJ0Y3Z3QTRreHY0Nkpxenktem9tNlljcUNlOERwaHNqVkllNWFxMzJpZkMxazFGcTN6cERJVHE1WXVhWGYxT2V6T3N1UzljUUc4cm9wMmlIMVF0Q2N6SXNtVHRnVlFqM01J?oc=5"
+          "title": "SERENAY SARIKAYA VE KIVANÇ TATLITUĞ’UN HALAY GÖRÜNTÜLERİ İLGİ GÖRDÜ - Denizli Yeni Olay Haber",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZFZzU0FyR1JpTmUyMnE3d2p4V01HdTVQbkhDVU5PWTh6UnY1MkVPX0pMY1YtR01fRnJQb3B3MV9UQUFaT3VtRnU0N01FVlBNaEc0SDFaUDB0aUhVYV9xY01KUXJQek9sOFNjTWF4dFprcXJxRzJEOGJvZi1VTFZveGNTdUhvZ0VRZlhJWlVzQXBYam1ybGJUOVluNTNPYWk0ZjB4UDFRZkJUaFZ3RnRr?oc=5"
         }
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 17.0,
+      "score": 14.0,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 1
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 2
@@ -472,56 +646,60 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 17
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 14
         }
       ],
-      "previousRank": 5,
-      "rank": 7,
-      "indexScore": 19.6
+      "previousRank": 7,
+      "rank": 10,
+      "indexScore": 19.0
     },
     {
-      "name": "Yusuf Dikeç",
+      "name": "Barış Alper Yılmaz",
       "category": "Sporcu",
-      "count24h": 13,
-      "previous24h": 1,
-      "headline": "Yusuf Dikeç ve Buğra Selimzade, Avrupa Şampiyonlar Ligi'nde bronz madalya kazandı - Anadolu Ajansı",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHVZV3pla1ozc2k4eXozbjA4MzVRd2FTQjNpaENoVlRIdmVrMTF3UlBHcVFCNDdISTlrTjhfWWplcmliY0tocWRVTjd1YWtKMGpmWExpY1p3RDYwTmE4ZjY0WmRRSmt1YlAwSnJuRE0zZkx0S3ZvMzdHdGw1elYxME9YYnFEQTg4XzlaRHdWRG53RDJhN0k1elYzcGktN3R6S01TZEM4UXBmNlU2ZlBseWhCZVk1V1Ri?oc=5",
+      "count24h": 11,
+      "previous24h": 13,
+      "headline": "Galatasaray'da Barış Alper Yılmaz fırtınası! 5 maçlık kusursuz seri - Hürriyet",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVdiOWxfR2FYNTJiN0gzQ1ZieGpJWlFIN1BpbG9DblZfeVhQalEzbmJCd28yRTdHMXRmR0h1MnFLYTZGZGJnREJtWmdfcUNlcVVreFZ3SVFNYTFXamxLNHY2RHdESWwtNEE3SWFkNjV5Ym4ya0xRYkE0dTNiNlZjN3p6VzF1SHF4dGY0anA5WThnTFVEMUVJVGZLZkFNZFJIc1ZWRDFlb1VMUkNxaWVjWWNn?oc=5",
       "articles": [
         {
-          "title": "Yusuf Dikeç ve Buğra Selimzade, Avrupa Şampiyonlar Ligi'nde bronz madalya kazandı - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHVZV3pla1ozc2k4eXozbjA4MzVRd2FTQjNpaENoVlRIdmVrMTF3UlBHcVFCNDdISTlrTjhfWWplcmliY0tocWRVTjd1YWtKMGpmWExpY1p3RDYwTmE4ZjY0WmRRSmt1YlAwSnJuRE0zZkx0S3ZvMzdHdGw1elYxME9YYnFEQTg4XzlaRHdWRG53RDJhN0k1elYzcGktN3R6S01TZEM4UXBmNlU2ZlBseWhCZVk1V1Ri?oc=5"
+          "title": "Galatasaray'da Barış Alper Yılmaz fırtınası! 5 maçlık kusursuz seri - Hürriyet",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVdiOWxfR2FYNTJiN0gzQ1ZieGpJWlFIN1BpbG9DblZfeVhQalEzbmJCd28yRTdHMXRmR0h1MnFLYTZGZGJnREJtWmdfcUNlcVVreFZ3SVFNYTFXamxLNHY2RHdESWwtNEE3SWFkNjV5Ym4ya0xRYkE0dTNiNlZjN3p6VzF1SHF4dGY0anA5WThnTFVEMUVJVGZLZkFNZFJIc1ZWRDFlb1VMUkNxaWVjWWNn?oc=5"
         },
         {
-          "title": "Milli atıcılar Yusuf Dikeç ve Buğra Selimzade'den bronz madalya - Nefes Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS0otNTBFTVE1UUQ3NndadjZXbFp6SkcxY0FGUjI4dEM4ZnNKWnFPcVJCRkJYOVVKRnBnNVh1MVhiRW9NRjBMdjNZNUtBS080NnN2NElEYm9ESHhjWVd0NFhCMXIxdkFqNUdWNHlnYlNRU1ZwNjlfQWR5dmduNXJzcFFoUEVpOXhuZUVGQXF3TFBsVVlzajhkLTVB?oc=5"
+          "title": "Barış Alper Yılmaz'dan inanılmaz seri! Rakipler çaresiz kaldı - Haberler",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGJWelhueHRVM0U3Ync1RUlscEt4RDE5UlVoQUpTMmhVZFJBTWtWdVNfNmtTWDVKMXpsczl1TnRsNkdQRG5HMVM3R1I5LWF4OVRzMUVuSERPX2lEWXZPSVVUelEzUHdfd0h4T0d6RWREbERXSEpPQ2E1aWw5Q2xjbTBybV9VbHhZRGljTDA4dXNuVURxZEtV0gGWAUFVX3lxTE84TzNTS05WM0hqUm5idXB2MTJkd1ZxYmhIaEw5QmZMSzJyeHhNR1dpOXNheFVBeXlNbFMzNnVLQWttOGg5T2RqOGp4WFRXR2NRR0FYSWZBVGVENG52NUlsZHg4SUZaaGF0bzZKWmpWU21xTWRpVlZtb21YYTR6UG1GWEtqbnhTYnlRRjNGSE40TmswODdWZw?oc=5"
         },
         {
-          "title": "Yusuf Dikeç ve Buğra Selimzade Avrupa’da bronz madalya kazandı - Haberci TV",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNTNnZk1YTUphYjV3TWltbmxxbE5qWlV1XzdEaUdZR1U4Mkp6VGxfMTJiUWVkLWFZWHNHd3BIbjRJcUdhUnIxallGTFU1eE85SWw2NWdRTGJnSGd0bHoxY3pwTElNX01pN2tqZUJVbFZVbEhlRW1rWmhIRHVwaUdmaWkxR09ieVNDNVU4bTNtbW1yNTNG?oc=5"
+          "title": "Galatasaray’da Barış Alper Yılmaz fırtınası! Perdeyi Lucas Torreira açtı - Galatasaray - Spor Haberleri - Milliyet",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlVFSmlGWWxXQ0dGemppOFkwUnA5M2pfRk1KaHI0c0Q0S0lXT2ZzeXdVb3RPWEd2bFNQWVpDM09RTXNmQ2YwS21wYXFHYWVmMS0tcnVkZmhYaGt1dmQzT0JRV2ZtLUZ4UkVIQ1BrX0JnV0tFZmVfanVDRmFZMFR3andRR0hxUGRwbjhQUGs2cEk0cmRLc2g4RjFHbXppWGRlWEs3dTVVQmYtWjhIaGtLSlBhOA?oc=5"
         }
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 14.37,
+      "score": 11.0,
       "history": [
         {
           "at": "2026-12-16T22:38:49Z",
-          "count": 1
+          "count": 12
         },
         {
           "at": "2026-12-17T09:54:18Z",
-          "count": 1
+          "count": 7
         },
         {
           "at": "2026-12-17T19:45:25Z",
-          "count": 1
+          "count": 4
         },
         {
           "at": "2026-12-18T00:37:43Z",
-          "count": 1
+          "count": 2
         },
         {
           "at": "2026-12-18T09:39:34Z",
-          "count": 1
+          "count": 11
         },
         {
           "at": "2026-12-18T19:46:15Z",
@@ -529,26 +707,30 @@
         },
         {
           "at": "2026-12-19T00:31:26Z",
-          "count": 13
+          "count": 12
         },
         {
           "at": "2026-12-19T09:15:43Z",
-          "count": 13
+          "count": 7
         },
         {
           "at": "2026-12-19T15:03:06Z",
-          "count": 13
+          "count": 3
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 11
         }
       ],
-      "previousRank": 9,
-      "rank": 8,
-      "indexScore": 16.6
+      "previousRank": 15,
+      "rank": 11,
+      "indexScore": 15.0
     },
     {
       "name": "Serenay Sarıkaya",
       "category": "Oyuncu",
-      "count24h": 13,
-      "previous24h": 55,
+      "count24h": 9,
+      "previous24h": 58,
       "headline": "Serenay Sarıkaya'nın göbek şovu geceye damga vurdu! Kıvanç Tatlıtuğ ile aynı partide buluştu - CNN Türk",
       "headlineUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ04xWDhkYnFiZTBfbUNJRFd0bUZxa2ppVUZUNldSeGhTVDExcjRFai1Dcm9tQzFhbUJiaGJnS0EzaGhiZ3FQV1FkX0k2Rnp3TnhHVTNXYlJIZlNPYzFFV2VZclZQRWN6V094Y2QzWEoyQjJ0Y3Z3QTRreHY0Nkpxenktem9tNlljcUNlOERwaHNqVkllNWFxMzJpZkMxazFGcTN6cERJVHE1WXVhWGYxT2V6T3N1UzljUUc4cm9wMmlIMVF0Q2N6SXNtVHRnVlFqM01J?oc=5",
       "articles": [
@@ -567,7 +749,7 @@
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 13.0,
+      "score": 9.0,
       "history": [
         {
           "at": "2026-12-16T22:38:49Z",
@@ -604,239 +786,31 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 13
-        }
-      ],
-      "previousRank": 2,
-      "rank": 9,
-      "indexScore": 15.0
-    },
-    {
-      "name": "Hande Erçel",
-      "category": "Oyuncu",
-      "count24h": 11,
-      "previous24h": 7,
-      "headline": "Hande Erçel'in teyzelik mesaisi! Minik yeğeniyle yeni paylaşımı kalpleri ısıttı... - Galeri - Trend Magazin - Sabah",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUp5OFh1dHYxQVBfZ000MEtZbTM3NEpkak5KYXN4WUxLU2tkcWt2NFpsMF9UbmtTOERidEVsUVEwb1RmYXpuSUFyaFNmbWVBQ3BLY0N6bmlrblJWd29wVEVBZmw4R0NzQjFSQTMtcmc4cHppdEQ2cFNWcnVtWHVVclhGLU1lNXJHcVVrRTRLMWxQdDNOUEQxOVBRZTJZR0RELUxtYUZqSm5XMEFLR2FIa0h3YXFMQjB4eWFOT3pVMnM?oc=5",
-      "articles": [
-        {
-          "title": "Hande Erçel'in teyzelik mesaisi! Minik yeğeniyle yeni paylaşımı kalpleri ısıttı... - Galeri - Trend Magazin - Sabah",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUp5OFh1dHYxQVBfZ000MEtZbTM3NEpkak5KYXN4WUxLU2tkcWt2NFpsMF9UbmtTOERidEVsUVEwb1RmYXpuSUFyaFNmbWVBQ3BLY0N6bmlrblJWd29wVEVBZmw4R0NzQjFSQTMtcmc4cHppdEQ2cFNWcnVtWHVVclhGLU1lNXJHcVVrRTRLMWxQdDNOUEQxOVBRZTJZR0RELUxtYUZqSm5XMEFLR2FIa0h3YXFMQjB4eWFOT3pVMnM?oc=5"
         },
         {
-          "title": "Hande Erçel kimdir, neden gündemde? - Yeni Alanya",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbzR4c3NpODhSSW1CYzcwc1BOdnpvTEhtNXBPdTBCN1RFZUlKaDl6Qnl3ODRDUm1hNU1CcUZWOUJ1WnkyUGlBNmNxVGNkem1LRDVmZkNER2plVE1rMm5yTG1rOUpWcVpGX1JTQQ?oc=5"
-        },
-        {
-          "title": "Hande Erçel’in Ablası Gamze Erçel’den doğum fotoğrafları - Odakgazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDFVWTZXazlEMWxPQ2tBNkNLZkJ2NFpvc25RcHB4emdUU2VoOTVPd25jcjZsdTV5amo4aWxVZ1FabFQ4U2lmZF9IY3g5bHlzUGpuc0g5ZndieU1QNWFSYlN4VUlWa3JYN1FJWnkzYlNVT1Btcm9BbEFVUFF0WF9NaVhmbmstNEhHQ2hF?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 11.3,
-      "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 7
-        },
-        {
-          "at": "2026-12-16T22:38:49Z",
-          "count": 13
-        },
-        {
-          "at": "2026-12-17T09:54:18Z",
-          "count": 18
-        },
-        {
-          "at": "2026-12-17T19:45:25Z",
-          "count": 16
-        },
-        {
-          "at": "2026-12-18T00:37:43Z",
-          "count": 15
-        },
-        {
-          "at": "2026-12-18T09:39:34Z",
-          "count": 9
-        },
-        {
-          "at": "2026-12-18T19:46:15Z",
-          "count": 3
-        },
-        {
-          "at": "2026-12-19T00:31:26Z",
-          "count": 3
-        },
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 9
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
-          "count": 11
-        }
-      ],
-      "previousRank": 10,
-      "rank": 10,
-      "indexScore": 13.0
-    },
-    {
-      "name": "Uğurcan Çakır",
-      "category": "Sporcu",
-      "count24h": 9,
-      "previous24h": 0,
-      "headline": "Uğurcan Çakır'dan 61 plaka kararı: Arabayı satamadık - Odatv",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnEzRHJ1ZUI0WFdRVUNqeFEta281dUV0bG9iNFJocnZrQ3ptT2dGQmVkd2dFRUh2UmdNY1BjdzUybU5rOWpxNlMyM0FONEpyeVkwbzR4ZUs2cFZTSTlzSl9rMXZQT3Itekc4YWY0bUxMR21zYXV6Z0xUYnMwbWE1T1gtMUVRYUtWVWVoQk5wLXo?oc=5",
-      "articles": [
-        {
-          "title": "Uğurcan Çakır'dan 61 plaka kararı: Arabayı satamadık - Odatv",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnEzRHJ1ZUI0WFdRVUNqeFEta281dUV0bG9iNFJocnZrQ3ptT2dGQmVkd2dFRUh2UmdNY1BjdzUybU5rOWpxNlMyM0FONEpyeVkwbzR4ZUs2cFZTSTlzSl9rMXZQT3Itekc4YWY0bUxMR21zYXV6Z0xUYnMwbWE1T1gtMUVRYUtWVWVoQk5wLXo?oc=5"
-        },
-        {
-          "title": "Uğurcan Çakır kimdir, neden gündemde? - Yeni Alanya",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fazdDcmw4Y3BSVi0yQXlPcDdaUUFnNTVvNXZZLVV0RkwzeXhDMGR1Q1drNDB3TURfajlMNFVqckFFVERNa3Jjc1hDVFhpSUE1eUJ4dV9yNTVDbm1DalZjdlNhdE84djNPOEJwaTZpQQ?oc=5"
-        },
-        {
-          "title": "Uğurcan Çakır: Plakayı değiştirmeyi düşünmüyorum - Habertürk",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWd2Mlg3NlBHU2FVSDNNdHVuaHVkN0N3ZFRjUDhpZ0J4NURETTc5ZDBjRF9WNkNhRVhTU1FLNXpXaGdweW5FY2VUY1FzdGVPd0NUTDdvdEVCbmpGSXgtSlYtOVU1dXNEM2lxVXd5MzF3RWw5ZnhlTlRPTUxJai1wR3lCYy1NcmdCS0FSWkNQTnZFYzFSWTE1ZVNR?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 9.89,
-      "history": [
-        {
-          "at": "2026-12-17T19:45:25Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-18T00:37:43Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-18T09:39:34Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-18T19:46:15Z",
-          "count": 2
-        },
-        {
-          "at": "2026-12-19T00:31:26Z",
-          "count": 2
-        },
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 7
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
+          "at": "2026-12-19T19:07:27Z",
           "count": 9
         }
       ],
-      "previousRank": 14,
-      "rank": 11,
-      "indexScore": 11.4
-    },
-    {
-      "name": "Özcan Deniz",
-      "category": "Oyuncu",
-      "count24h": 4,
-      "previous24h": 0,
-      "headline": "Özcan Deniz'den çarpıcı itiraf: Her şeyimi kaybettim - Son Dakika",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWVrTmljaW9YLWpGWnJMVXpDbjUtZUpEOE52WGtNUXo0Z0hfMHV4SFB3c0JkN3hBMkFVd3F5dkRwcnYzNHRKeU41b2V1YUtVZmQ0WTJKMXNWcWpKQmRpdDFYMnc0Q2RxUWxXTXdMV0tXaFdQd291LXhpdlU1cGQtN2ZmYXFlX0lsVnp5ZmRxcW5XbEZTMzJ2QmRpTGxma2fSAZwBQVVfeXFMT3BDcXlLd0F6aHpYVmJVY0RpTk5vdVI5WVdfaUMybm9OVGJyM2hrNWJ2TDZpcFJiVUViYk1PSlpQSE56a2hNSjFRZ21xQlpPSmVvZEgyZXByRVhqNDBkYW43aUdhZU4zTU5GXzQxdHI0X1hyUGdGcGw1RmNwQTY0V2F6OWM2bHZFSFg4b1ZCTUdEVFNCUjVEZkUyX2k1?oc=5",
-      "articles": [
-        {
-          "title": "Özcan Deniz'den çarpıcı itiraf: Her şeyimi kaybettim - Son Dakika",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWVrTmljaW9YLWpGWnJMVXpDbjUtZUpEOE52WGtNUXo0Z0hfMHV4SFB3c0JkN3hBMkFVd3F5dkRwcnYzNHRKeU41b2V1YUtVZmQ0WTJKMXNWcWpKQmRpdDFYMnc0Q2RxUWxXTXdMV0tXaFdQd291LXhpdlU1cGQtN2ZmYXFlX0lsVnp5ZmRxcW5XbEZTMzJ2QmRpTGxma2fSAZwBQVVfeXFMT3BDcXlLd0F6aHpYVmJVY0RpTk5vdVI5WVdfaUMybm9OVGJyM2hrNWJ2TDZpcFJiVUViYk1PSlpQSE56a2hNSjFRZ21xQlpPSmVvZEgyZXByRVhqNDBkYW43aUdhZU4zTU5GXzQxdHI0X1hyUGdGcGw1RmNwQTY0V2F6OWM2bHZFSFg4b1ZCTUdEVFNCUjVEZkUyX2k1?oc=5"
-        },
-        {
-          "title": "Özcan Deniz'in ailesiyle ilgili itirafları Biz Bize'de - Sabah",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2Y5a0R2REo0WHlGUWc3SDRKRkNjYVozQkkxZXlNeTVkUGhiS21UUUIydmNLaHRfUXFRcWdPRk00NzJqS2RSbEpURFNBMk1DNGNKX1cteVRYZURhcU80QnpWTHhPM05QdWFBYXdlYmkxUk9XVnFPUXBTRk9YU1Rsc194TlVwZ1dsVGVJdXRYTmx0enByT25YVnRyTdIBmwFBVV95cUxPa2Y5a0R2REo0WHlGUWc3SDRKRkNjYVozQkkxZXlNeTVkUGhiS21UUUIydmNLaHRfUXFRcWdPRk00NzJqS2RSbEpURFNBMk1DNGNKX1cteVRYZURhcU80QnpWTHhPM05QdWFBYXdlYmkxUk9XVnFPUXBTRk9YU1Rsc194TlVwZ1dsVGVJdXRYTmx0enByT25YVnRyTQ?oc=5"
-        },
-        {
-          "title": "Özcan Deniz, ailesiyle yaşadığı sorunlardan bahsetti - Ensonhaber",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUotSWdKZlJYekVVdUR0a1hvWG4tbld4Tjc5cFR2TVFwLXZheDNDdVcyU1p0aUx4bUx1ejNPc1hmd0p0YmFOYmdvcFZxdWNMZXpKbmlySTlOVGVLN2EwRkJMMy02NzRlc3plM2czaTl5VGM3d0JtOVdIX0FBX2M3c0NCTFVmeDhLZVhoaFpXRUI?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 4.23,
-      "history": [
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
-          "count": 4
-        }
-      ],
-      "previousRank": 29,
+      "previousRank": 9,
       "rank": 12,
-      "indexScore": 4.9
-    },
-    {
-      "name": "Afra Saraçoğlu",
-      "category": "Oyuncu",
-      "count24h": 3,
-      "previous24h": 0,
-      "headline": "Toynak ayakkabı modası ünlüleri sardı! Afra Saraçoğlu ve Ozan Tufan da akıma katıldı - Bursada Bugün",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGlvMS1vMEU3RnFCZ2dCVTdhdWhLcWZMUlZIamZITEZrVkZhYkJ3Z2hJMkk4Um5sbmg5dVRyVkFGYWRJZVJoZ3RmblNTNkxSR0RKbXRXREhwOU1ORl9YbUtoY2U5bDJxYmtWajVMZ1ZiOWU5YVZaNVpwbHNtcUM1VnV6Q2VyVG9JVnJxWlR0S0xDcWwtMXFmRlJDSkl1NVhGZkZoWW45LW5QVXBrdTFPSy04ekpFWHRTV0llWlBkRW5QTjc0Wi0tNzZUMNIBzgFBVV95cUxQNng4d3FuZlp5SC1YMGhkWDdXWUJ1eTNUaXhJalRETWR4bWJsVkJYQUtZaWxLNy1mTmJlVkw4X1RyNWNyd285ZE5rc3lUM2Q1ek5fOW11bFNQODkzT1hheGpDSFp5a1piX3J6Uk1DVXdnRVR1N2lyZkZReDVfSEtvLWpxVXlTWUFTeGk5Rk4wMi1vNU5NQ0luNnB4ZEN4cDMteVJ4VWpPVE5DSTFuREI5LWdnNmJmQWRMMTJtTUYxc2hUbHM4OTZyT0dUNklGQQ?oc=5",
-      "articles": [
-        {
-          "title": "Toynak ayakkabı modası ünlüleri sardı! Afra Saraçoğlu ve Ozan Tufan da akıma katıldı - Bursada Bugün",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGlvMS1vMEU3RnFCZ2dCVTdhdWhLcWZMUlZIamZITEZrVkZhYkJ3Z2hJMkk4Um5sbmg5dVRyVkFGYWRJZVJoZ3RmblNTNkxSR0RKbXRXREhwOU1ORl9YbUtoY2U5bDJxYmtWajVMZ1ZiOWU5YVZaNVpwbHNtcUM1VnV6Q2VyVG9JVnJxWlR0S0xDcWwtMXFmRlJDSkl1NVhGZkZoWW45LW5QVXBrdTFPSy04ekpFWHRTV0llWlBkRW5QTjc0Wi0tNzZUMNIBzgFBVV95cUxQNng4d3FuZlp5SC1YMGhkWDdXWUJ1eTNUaXhJalRETWR4bWJsVkJYQUtZaWxLNy1mTmJlVkw4X1RyNWNyd285ZE5rc3lUM2Q1ek5fOW11bFNQODkzT1hheGpDSFp5a1piX3J6Uk1DVXdnRVR1N2lyZkZReDVfSEtvLWpxVXlTWUFTeGk5Rk4wMi1vNU5NQ0luNnB4ZEN4cDMteVJ4VWpPVE5DSTFuREI5LWdnNmJmQWRMMTJtTUYxc2hUbHM4OTZyT0dUNklGQQ?oc=5"
-        },
-        {
-          "title": "Sonunda Geliyor: Afra Saraçoğlu'nun Disney+ Yapımı Pera'nın Yayın Tarihi ve Kadrosu Belli Oldu! - Onedio",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeVFOQnNrM1QtQThOdnNCNEdZMVB2RGFTX1djTV80bEFEbFB3aG5WTWlvUE9pNTJJQzZPMkp3LXliYmo3amFXOWxTQ3BLVzRNeTJKTlA2RDBVUThKUVZpMFRhaklQLThOWjgtcGVwa2VqMEN1TTRlMDRVblFicWlvUWpPdzVWRTFBSk9HWkZ5QnZFY2dMb2RpR1VMYVhPeGM1UV9EV0dVamh3WGo2NWJSZFlodnFTNWRISENJWWV6Ui0xbm8?oc=5"
-        },
-        {
-          "title": "Afra Saraçoğlu'nun Başrolde Olduğu Disney+ Dizisi Pera: Gör Beni'nin Fragmanı Yayınlandı - Onedio",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPckN0Sl9XZndSa2pacVFFOEpzZkdXakRMYXViZ3dYVWJSVFhaMzI3RWFJYms5TFEwSC1RLTJyY1czUUJnS2Q0NVNMUnVUVkxOV2RHZmNBV0wyYlhIaS1YRDF6cjdjOUFWMEhyb2ZuanVxRDBSb0k3VlZJUmlrRk1EdjlmTDR5NGw5di1RanVrMTl4a3Y1bENJejk4N2lCT1dIZ01qY29SZEZwVGtsTEp3SVdKdHA4YjJrancw?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 3.14,
-      "history": [
-        {
-          "at": "2026-12-18T19:46:15Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-19T00:31:26Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 2
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
-          "count": 3
-        }
-      ],
-      "previousRank": 23,
-      "rank": 13,
-      "indexScore": 3.6
+      "indexScore": 12.2
     },
     {
       "name": "Hadise",
       "category": "Müzisyen",
       "count24h": 3,
-      "previous24h": 1,
-      "headline": "O Ses Türkiye 2027 yılbaşı jürileri kim olacak, Murat Boz Hadise jüriye katılacak mı, diğer üyeler kimler? - YeniSöke Gazetesi",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZF9ieDkwdDdCUklaQWE2RFpqNXBrclJ4dldIOWlVRUtkM01WdXQ4aXdnaFl5cVlNVk96WFpUeXk0RTlCQjJYdklTY1RueGdUcFk4QVQtMmpXb3lWbnRvRUhWdG4zanlGVjctRUtfWWtQdzk1X2dLV0x6WnRldEVGa1E1cW9fc1lsSnYwak4tU2M4T3dLVVJJYTlLSFFVdWtlaU9zd0pjUTZ3N0ZMRm1oWFFtRXhHQ2oyc2FfcVFsZlVoOU50eGw2TmdZNV9sNy1TY1lnMXBCV3BmNjZJWmk1dw?oc=5",
+      "previous24h": 2,
+      "headline": "O Ses Türkiye 2027 jüri üyeleri kimler, Murat Boz dışında kimler olacak, Hadise jüride mi? - kayserihaber.com",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3BPblQtTnNTUlFrZGFENVBQaUhvQ1Jhb3RScFUtY0N2TEV4cGo4Ym5EeWVhS0J0N0xpb2U5VmZ1WmQtcXYxd3EtYXRQbEkwYTRuaWh0QVJvWFc0R0hNTnBCMHNIVE9aNHhGSVNFeUlCNVZSZUE2aXpYWXR3RU1LdkdicGRxWGt6WHJuT0Y4MmwzQ0pseXRVZFdzUmxNeG5YWDcwZjJ5TXh4cTk2UW5ZYlQzUE1GbHM?oc=5",
       "articles": [
+        {
+          "title": "O Ses Türkiye 2027 jüri üyeleri kimler, Murat Boz dışında kimler olacak, Hadise jüride mi? - kayserihaber.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3BPblQtTnNTUlFrZGFENVBQaUhvQ1Jhb3RScFUtY0N2TEV4cGo4Ym5EeWVhS0J0N0xpb2U5VmZ1WmQtcXYxd3EtYXRQbEkwYTRuaWh0QVJvWFc0R0hNTnBCMHNIVE9aNHhGSVNFeUlCNVZSZUE2aXpYWXR3RU1LdkdicGRxWGt6WHJuT0Y4MmwzQ0pseXRVZFdzUmxNeG5YWDcwZjJ5TXh4cTk2UW5ZYlQzUE1GbHM?oc=5"
+        },
         {
           "title": "O Ses Türkiye 2027 yılbaşı jürileri kim olacak, Murat Boz Hadise jüriye katılacak mı, diğer üyeler kimler? - YeniSöke Gazetesi",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZF9ieDkwdDdCUklaQWE2RFpqNXBrclJ4dldIOWlVRUtkM01WdXQ4aXdnaFl5cVlNVk96WFpUeXk0RTlCQjJYdklTY1RueGdUcFk4QVQtMmpXb3lWbnRvRUhWdG4zanlGVjctRUtfWWtQdzk1X2dLV0x6WnRldEVGa1E1cW9fc1lsSnYwak4tU2M4T3dLVVJJYTlLSFFVdWtlaU9zd0pjUTZ3N0ZMRm1oWFFtRXhHQ2oyc2FfcVFsZlVoOU50eGw2TmdZNV9sNy1TY1lnMXBCV3BmNjZJWmk1dw?oc=5"
-        },
-        {
-          "title": "O Ses Türkiye 2027 Yılbaşı jürileri kim? | Seda Sayan ve Hadise jüride olacak mı, ilk kesinleşen isim kim? O Ses Türkiye 2027 yılbaşı jürileri kim olacak, konuklar kimler? - Yozgat",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOVTV5eXpmYmxfY19MSmVpSGFwZ2hqR1BVNFdRRUtLTnpDU0lqNFJNQ1RBWlRFdFd3UHZpemdqbmRNUTVvTmh2SzVmSWNBdnAwX2hVZ2Q4M0dFSElxYlZZdGx4eWtwZ05heURRLUplTlp1dzNReDYwNk00TkRBTFhndWwzaEdEaFY4cUhjNVN0ZmtHU0ZuUTk4NDFIN3htSmtnYklVdWxra2FaZ2dvZ2otUGIzUnNObTI1U3VOZVdHZ2F2eHdNVjBxV0Y3QWZldVhtalpsTGpMSWFiU20zaVpETmx6ZWw1Qkg0bHVENHFPd09zYVNmZW1uTUxXMERQdVRaVHBPVjlaMzAyNVhOZEdlZzlzcjBKYVo2YUtTaFkxaGREUE9JUmc?oc=5"
         },
         {
           "title": "O Ses Türkiye 2027 geçen yılın jürisi kimlerdi, Hadise Murat Boz yeniden yarışacak mı, Gupse Özay dönecek mi? - Kalenin Sesi",
@@ -845,7 +819,7 @@
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 3.08,
+      "score": 3.04,
       "history": [
         {
           "at": "2026-12-18T19:46:15Z",
@@ -862,97 +836,81 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 3
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 3
         }
       ],
-      "previousRank": 20,
-      "rank": 14,
-      "indexScore": 3.6
+      "previousRank": 14,
+      "rank": 13,
+      "indexScore": 4.1
     },
     {
-      "name": "Barış Alper Yılmaz",
-      "category": "Sporcu",
+      "name": "Melis Sezen",
+      "category": "Oyuncu",
       "count24h": 3,
-      "previous24h": 14,
-      "headline": "Barış Alper Yılmaz ve Yunus Akgün defteri kapandı: Dursun Özbek net talimat verdi - Halk TV",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXZXaV9mWXExTk80Y1d5SEJsc195ajVSZnhCMHVqUXFmR24yZnplX1BDSmxMY0NYSnVrTjR0Q1RWbW9BTkUyeDEtM3F4ZkxNOWtwMl9tbDAxXzQzLS1SMnB2LTJZZHRFX2hsWE52d2tRTk1zVjZIdktNMHlWR2U2Mno2V3lKR19mMWNiRXNtQ0x4dS1xRVZuV1hhQWxtalpHbElscUhobjJhbldQbXUtekJGemRwazQ?oc=5",
+      "previous24h": 2,
+      "headline": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5",
       "articles": [
         {
-          "title": "Barış Alper Yılmaz ve Yunus Akgün defteri kapandı: Dursun Özbek net talimat verdi - Halk TV",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXZXaV9mWXExTk80Y1d5SEJsc195ajVSZnhCMHVqUXFmR24yZnplX1BDSmxMY0NYSnVrTjR0Q1RWbW9BTkUyeDEtM3F4ZkxNOWtwMl9tbDAxXzQzLS1SMnB2LTJZZHRFX2hsWE52d2tRTk1zVjZIdktNMHlWR2U2Mno2V3lKR19mMWNiRXNtQ0x4dS1xRVZuV1hhQWxtalpHbElscUhobjJhbldQbXUtekJGemRwazQ?oc=5"
+          "title": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5"
         },
         {
-          "title": "GALATASARAY ALANYASPOR MAÇI İLK 11! GALATASARAY-ALANYASPOR MAÇI NE ZAMAN, SAAT KAÇTA, HANGİ KANALDA? ŞİFRESİZ CANLI İZLE| BARIŞ ALPER YILMAZ OYNAYACAK MI? - Posta",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa0hYOU4yWGFxamhhbFZGWjNQVVJDNkhIbUplbGt2Z0QxR19qX2dTNjI4aFBwZWFheUE3b2w4YVh1eG04LVEyMzM5aWhqbWZNc0lmRmo1TEVORHhvZmdjYjNDMWpFa3EyQVNKS0FoRHlfMmdJeHd1S0FyTVRJeFd4VGRkckhnSmszSVJkTjB6MzNnYnJpZHFpN2JaVWw4dzZ5YWhkVTJTR1ZEaE9JOWVGbTJ1V09ob0pYY3hHVjhHV05oTTZ2U3pTMTFrTG9EZFNDaTNMVEk3TDljNFdNczBHTlhBNGRlSEJlcnhOdm90T0xMVUFpSjFDbngtRzg?oc=5"
+          "title": "Melis Sezen, Aras Bulut İynemli ve Nilperi Şahinkaya hakkında takipsizlik kararı - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16cFViQTM2Y3JXZHExZy1qX2dJbTlLX0FEbXc3dmxBM25lSHQyLXpwLXRvRHdPMW55OHpB?oc=5"
         },
         {
-          "title": "Galatasaray'da Barış Alper Yılmaz ve Yunus Akgün kararı! - Ortadoğu Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONEVWSWxSdnhVZS1KdUdESS1uWnhuY0VCa0VSc20yNVhxQXhmNmVhU1pKQ0pSNl90QkNTSXhYOXJ4OHFlLVNVWWNlMTZzT3ZZSTFZcXBwdjF6NjU5dG9ubTZpaGhyTVhDOHZmUE1lTklJaEpEeHhmaTVqOVpaMzRtWGQwZnNCVzhpX0s2aTBicG0tazd2SXB5SzBYa0loNU15?oc=5"
+          "title": "Ebru Gündeş'in konserinde anlamlı anma! Melis Sezen'den şarkı sözlü gönderme - A Haber",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3V5c1hGeUZYZjcyaUVoMVJNcHBfNmMyVVBKNXlMMmtFUmk1em5kdi1Xa2xxQm5hOFNLRThaTWJ0eEFmZUhVX20xNWZpUG5IN2pwMHVKN3VrVDJxWUdoZ2NxOS1lZWZ0WHhWTlJ3azhUaVVYZFBIY2NTTzJ2dFdER293WFZtTjI5Z2U5NQ?oc=5"
         }
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 3.0,
+      "score": 3.04,
       "history": [
         {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 11
-        },
-        {
-          "at": "2026-12-16T22:38:49Z",
-          "count": 12
-        },
-        {
-          "at": "2026-12-17T09:54:18Z",
-          "count": 7
-        },
-        {
-          "at": "2026-12-17T19:45:25Z",
-          "count": 4
-        },
-        {
-          "at": "2026-12-18T00:37:43Z",
-          "count": 2
-        },
-        {
-          "at": "2026-12-18T09:39:34Z",
-          "count": 11
-        },
-        {
           "at": "2026-12-18T19:46:15Z",
-          "count": 13
+          "count": 1
         },
         {
           "at": "2026-12-19T00:31:26Z",
-          "count": 12
+          "count": 1
         },
         {
           "at": "2026-12-19T09:15:43Z",
-          "count": 7
+          "count": 2
         },
         {
           "at": "2026-12-19T15:03:06Z",
+          "count": 2
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
           "count": 3
         }
       ],
-      "previousRank": 15,
-      "rank": 15,
-      "indexScore": 3.5
+      "previousRank": 22,
+      "rank": 14,
+      "indexScore": 4.1
     },
     {
       "name": "Burak Özçivit",
       "category": "Oyuncu",
       "count24h": 3,
       "previous24h": 5,
-      "headline": "Burak Özçivit bu kez oyunculuğu bıraktı, kamerayı eline aldı! Setten eğlenceli görüntüler - Bursada Bugün",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWkzcWdlZkYzRzRiS2J6c3o5LTM4eXZnZmRSV0pUVDhZajhEaVN0eFNfNEpjV0ZfOE9qQlo3RmNweGh6UHpiOGZvM3NEYVlCSnN4Zm8zYXg5UEFkSFk4bFlqWjcway1VTVNPMDdlY3h0aGJ6UWtxbkxYSU03Z3lPN0xqY0V4V3ZUS0xYZzYwdUdqa2l1QVdXdVJPRkZqZU9RbU1zdGdpby1vNWxTa1AtR1JWRFZ4Qml6Zmw0aVUtTGtxX1czUUt3SW1EajZEVkFk0gHTAUFVX3lxTFB4U2lQQ3JzSFJyVDF3d1BlTXB5ZVlnaTZfMHVCRFFsVnR5bnF1UTN4NFpSOGtJS0F0d21kdkZxQVEzdkk4b090NTBsbWRjaWd1R2xuMEdnZF9pYjFyRlo5c3hENEthNGdab1RWRkpCTlZCSkZISFE3VjQ1dmZqMXhpZ1hwbHR3b3lGT2ZyUE1SUmhtMWNVZzl3SDJVX0l5S2dCeGo4Vkp2WjNpYXRiSy1zS1pSWU9aakt1U0tJck9FV2Vta2ZGNEVGY3F0cFczZ0pPN3c?oc=5",
+      "headline": "Burak Özçivit kamerayı devraldı! - Sabah",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84YTZJc0NJelhlOHZUX3FvV25LYVdwZXdWZjI2TEJteHpOV25FUEFVdnJHZEZISTlhMWdsRHhpa3djUGstMGRYMW5iM3FQSm5iWTBxY3dyMnVqQk9pbEtVOEtNdEw2bkJOcUsyM2ZBeTZ4RFdacUZjRjF2SXDSAX9BVV95cUxNRXhrWllpUjBxOVFiMEZRdFRtV1g3QTBtMVZsMno5RFZaYUZOYjI0QXlmZUtsbVcyQUJIZFoyWHhnQ244bDVoSDVxd2hod3VQLVBLZWNPeUFSZ3VaaElZWlpWWTNlTGFLeTN1MmZzejVpdWxaTjFHSXo4Y2ZndE5v?oc=5",
       "articles": [
-        {
-          "title": "Burak Özçivit bu kez oyunculuğu bıraktı, kamerayı eline aldı! Setten eğlenceli görüntüler - Bursada Bugün",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWkzcWdlZkYzRzRiS2J6c3o5LTM4eXZnZmRSV0pUVDhZajhEaVN0eFNfNEpjV0ZfOE9qQlo3RmNweGh6UHpiOGZvM3NEYVlCSnN4Zm8zYXg5UEFkSFk4bFlqWjcway1VTVNPMDdlY3h0aGJ6UWtxbkxYSU03Z3lPN0xqY0V4V3ZUS0xYZzYwdUdqa2l1QVdXdVJPRkZqZU9RbU1zdGdpby1vNWxTa1AtR1JWRFZ4Qml6Zmw0aVUtTGtxX1czUUt3SW1EajZEVkFk0gHTAUFVX3lxTFB4U2lQQ3JzSFJyVDF3d1BlTXB5ZVlnaTZfMHVCRFFsVnR5bnF1UTN4NFpSOGtJS0F0d21kdkZxQVEzdkk4b090NTBsbWRjaWd1R2xuMEdnZF9pYjFyRlo5c3hENEthNGdab1RWRkpCTlZCSkZISFE3VjQ1dmZqMXhpZ1hwbHR3b3lGT2ZyUE1SUmhtMWNVZzl3SDJVX0l5S2dCeGo4Vkp2WjNpYXRiSy1zS1pSWU9aakt1U0tJck9FV2Vta2ZGNEVGY3F0cFczZ0pPN3c?oc=5"
-        },
         {
           "title": "Burak Özçivit kamerayı devraldı! - Sabah",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84YTZJc0NJelhlOHZUX3FvV25LYVdwZXdWZjI2TEJteHpOV25FUEFVdnJHZEZISTlhMWdsRHhpa3djUGstMGRYMW5iM3FQSm5iWTBxY3dyMnVqQk9pbEtVOEtNdEw2bkJOcUsyM2ZBeTZ4RFdacUZjRjF2SXDSAX9BVV95cUxNRXhrWllpUjBxOVFiMEZRdFRtV1g3QTBtMVZsMno5RFZaYUZOYjI0QXlmZUtsbVcyQUJIZFoyWHhnQ244bDVoSDVxd2hod3VQLVBLZWNPeUFSZ3VaaElZWlpWWTNlTGFLeTN1MmZzejVpdWxaTjFHSXo4Y2ZndE5v?oc=5"
+        },
+        {
+          "title": "Burak Özçivit bu kez oyunculuğu bıraktı, kamerayı eline aldı! Setten eğlenceli görüntüler - Bursada Bugün",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWkzcWdlZkYzRzRiS2J6c3o5LTM4eXZnZmRSV0pUVDhZajhEaVN0eFNfNEpjV0ZfOE9qQlo3RmNweGh6UHpiOGZvM3NEYVlCSnN4Zm8zYXg5UEFkSFk4bFlqWjcway1VTVNPMDdlY3h0aGJ6UWtxbkxYSU03Z3lPN0xqY0V4V3ZUS0xYZzYwdUdqa2l1QVdXdVJPRkZqZU9RbU1zdGdpby1vNWxTa1AtR1JWRFZ4Qml6Zmw0aVUtTGtxX1czUUt3SW1EajZEVkFk0gHTAUFVX3lxTFB4U2lQQ3JzSFJyVDF3d1BlTXB5ZVlnaTZfMHVCRFFsVnR5bnF1UTN4NFpSOGtJS0F0d21kdkZxQVEzdkk4b090NTBsbWRjaWd1R2xuMEdnZF9pYjFyRlo5c3hENEthNGdab1RWRkpCTlZCSkZISFE3VjQ1dmZqMXhpZ1hwbHR3b3lGT2ZyUE1SUmhtMWNVZzl3SDJVX0l5S2dCeGo4Vkp2WjNpYXRiSy1zS1pSWU9aakt1U0tJck9FV2Vta2ZGNEVGY3F0cFczZ0pPN3c?oc=5"
         },
         {
           "title": "Burak Özçivit'in Başrolünde Yer Aldığı Güneşin Doğduğu Yer Dizisine Sürpriz Transfer! - Onedio",
@@ -998,17 +956,21 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 3
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 3
         }
       ],
-      "previousRank": 13,
-      "rank": 16,
-      "indexScore": 3.5
+      "previousRank": 16,
+      "rank": 15,
+      "indexScore": 4.1
     },
     {
       "name": "Cem Yılmaz",
       "category": "Komedyen",
       "count24h": 3,
-      "previous24h": 17,
+      "previous24h": 16,
       "headline": "Cem Yılmaz... İLAÇLARINI PAYLAŞTI; ESPRİYİ PATLATTI! - Magazin Kolik",
       "headlineUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBac0p4VDdRQWtFWXFyOGZOdEU3MG02MWVCWDF5bFczNS0zWTZMOG95TjZ1d1ZJSUo2akN1Y09VUS10Y2RER3l4ODRNY2c4SEhvMkRnSGJIQlFuNUdoSDJUMNIBcEFVX3lxTE9qT25MSDFpa2xMM2E0cGFTRWhUTW50QkJfdG5WcEx4LWhyTWNQU3otRWg5d3hXYmgyZW0yaFVPSWo3ZjlJTndnaXpmd05wTkVaT2lPcmY1X2NLb25OMEw2dUlzZ09lb2hhQzNyd0w1TUw?oc=5",
       "articles": [
@@ -1029,10 +991,6 @@
       "googleTrending": false,
       "score": 3.0,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 14
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 11
@@ -1068,11 +1026,119 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 3
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 3
+        }
+      ],
+      "previousRank": 17,
+      "rank": 16,
+      "indexScore": 4.1
+    },
+    {
+      "name": "Yusuf Dikeç",
+      "category": "Sporcu",
+      "count24h": 3,
+      "previous24h": 11,
+      "headline": "Yusuf Dikeç ve Buğra Selimzade, Avrupa Şampiyonlar Ligi'nde bronz madalya kazandı - Anadolu Ajansı",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHVZV3pla1ozc2k4eXozbjA4MzVRd2FTQjNpaENoVlRIdmVrMTF3UlBHcVFCNDdISTlrTjhfWWplcmliY0tocWRVTjd1YWtKMGpmWExpY1p3RDYwTmE4ZjY0WmRRSmt1YlAwSnJuRE0zZkx0S3ZvMzdHdGw1elYxME9YYnFEQTg4XzlaRHdWRG53RDJhN0k1elYzcGktN3R6S01TZEM4UXBmNlU2ZlBseWhCZVk1V1Ri?oc=5",
+      "articles": [
+        {
+          "title": "Yusuf Dikeç ve Buğra Selimzade, Avrupa Şampiyonlar Ligi'nde bronz madalya kazandı - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHVZV3pla1ozc2k4eXozbjA4MzVRd2FTQjNpaENoVlRIdmVrMTF3UlBHcVFCNDdISTlrTjhfWWplcmliY0tocWRVTjd1YWtKMGpmWExpY1p3RDYwTmE4ZjY0WmRRSmt1YlAwSnJuRE0zZkx0S3ZvMzdHdGw1elYxME9YYnFEQTg4XzlaRHdWRG53RDJhN0k1elYzcGktN3R6S01TZEM4UXBmNlU2ZlBseWhCZVk1V1Ri?oc=5"
+        },
+        {
+          "title": "Yusuf Dikeç ve Buğra Selimzade Avrupa’da bronz madalya kazandı - Haberci TV",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNTNnZk1YTUphYjV3TWltbmxxbE5qWlV1XzdEaUdZR1U4Mkp6VGxfMTJiUWVkLWFZWHNHd3BIbjRJcUdhUnIxallGTFU1eE85SWw2NWdRTGJnSGd0bHoxY3pwTElNX01pN2tqZUJVbFZVbEhlRW1rWmhIRHVwaUdmaWkxR09ieVNDNVU4bTNtbW1yNTNG?oc=5"
+        },
+        {
+          "title": "Yusuf Dikeç Avrupa Şampiyonlar Ligi’nde Bronz Madalya Kazandı - Ajans344",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUtRd1Q2QWNtUjFGazh4aXhhTVd5X2p4ZTBzOXhhZk4weFJZMVptUjlQZkdIVExNUjBmWWprenJubFRWWkIzNHlLc293NjQtVEIydlhLSEJfcUUtTF9RZlctU29yZThIY3U0bkZUX2VXSm81VV96cDZ5d2JiYThVNkdObnV4RXNTZm1HZFp5THMyNXYyVWZHbGhnQUh5clVpSm9HOFlFVDRsMWZTU0sxSlNPcHd5U0U?oc=5"
+        }
+      ],
+      "discovered": false,
+      "googleTrending": false,
+      "score": 3.0,
+      "history": [
+        {
+          "at": "2026-12-16T22:38:49Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-17T09:54:18Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-17T19:45:25Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-18T00:37:43Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-18T09:39:34Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-18T19:46:15Z",
+          "count": 13
+        },
+        {
+          "at": "2026-12-19T00:31:26Z",
+          "count": 13
+        },
+        {
+          "at": "2026-12-19T09:15:43Z",
+          "count": 13
+        },
+        {
+          "at": "2026-12-19T15:03:06Z",
+          "count": 13
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 3
         }
       ],
       "previousRank": 8,
       "rank": 17,
-      "indexScore": 3.5
+      "indexScore": 4.1
+    },
+    {
+      "name": "Aras Bulut İynemli",
+      "category": "Oyuncu",
+      "count24h": 2,
+      "previous24h": 0,
+      "headline": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5",
+      "articles": [
+        {
+          "title": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5"
+        },
+        {
+          "title": "Melis Sezen, Aras Bulut İynemli ve Nilperi Şahinkaya hakkında takipsizlik kararı - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16cFViQTM2Y3JXZHExZy1qX2dJbTlLX0FEbXc3dmxBM25lSHQyLXpwLXRvRHdPMW55OHpB?oc=5"
+        }
+      ],
+      "discovered": false,
+      "googleTrending": false,
+      "score": 2.06,
+      "history": [
+        {
+          "at": "2026-12-19T15:03:06Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 2
+        }
+      ],
+      "previousRank": 25,
+      "rank": 18,
+      "indexScore": 2.8
     },
     {
       "name": "Sefo",
@@ -1102,61 +1168,31 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 2
-        }
-      ],
-      "previousRank": 19,
-      "rank": 18,
-      "indexScore": 2.3
-    },
-    {
-      "name": "Çağatay Ulusoy",
-      "category": "Oyuncu",
-      "count24h": 2,
-      "previous24h": 1,
-      "headline": "Çağatay Ulusoy'lu Eşref Tek'ten Güneşli Günler'e Bu Hafta Başlayan 8 Yapım Belli Oldu - Onedio",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVW1nY19oT3hETWVyU3VyWkFObFp4ZXp6UFBURXhNQ2x3ZHlCRXh1bDE2bGdJWEZVWklGS3cyLWZQZDZ0NU9wMWNmSFVrRUIwVU1ad2xNeERtakpRM2RaVzR0ZjNGOEpsZzRSX3c3cS1vY3BSZ2tHdFNZSllrb0VabXhRSnFaTnZ1UlZDMzZPaVVHdm5CODFqWVkxZUdZcEhsSlhqZXl6NWpQUTdfTjdJQkpCaUd4ajdaVnc?oc=5",
-      "articles": [
-        {
-          "title": "Çağatay Ulusoy'lu Eşref Tek'ten Güneşli Günler'e Bu Hafta Başlayan 8 Yapım Belli Oldu - Onedio",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVW1nY19oT3hETWVyU3VyWkFObFp4ZXp6UFBURXhNQ2x3ZHlCRXh1bDE2bGdJWEZVWklGS3cyLWZQZDZ0NU9wMWNmSFVrRUIwVU1ad2xNeERtakpRM2RaVzR0ZjNGOEpsZzRSX3c3cS1vY3BSZ2tHdFNZSllrb0VabXhRSnFaTnZ1UlZDMzZPaVVHdm5CODFqWVkxZUdZcEhsSlhqZXl6NWpQUTdfTjdJQkpCaUd4ajdaVnc?oc=5"
         },
         {
-          "title": "Aybüke Pusat kimdir, kaç yaşında, nereli? Dizileri, eğitimi ve Çağatay Ulusoy ile Eşref Tek projesi - Milli Gazete",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3RUczc4MS1pbkR5dGN1bm9TcE5OUmR0X2FJQ21vQUFHcEVPWnBndTh2X1d3ajgweGpaNW41U2MyYlZmcVRUTDBKdEwyN2FRdzlNWGhnU2FoY2YyYnRrSkY5V2t3Y0ZJSVZHRDVOckxGOFNYR1gtdExwMzRfMWNBQ3NGdWwzenJmUjc0ZVl0T2tSSjhhSzFVdG45em9RVG45VnlUbGg1ZUJ3SGZMejVxQ2p2dlZUOTR3aEVWMU5YYnlHcVN6?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 2.03,
-      "history": [
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
+          "at": "2026-12-19T19:07:27Z",
           "count": 2
         }
       ],
-      "previousRank": 32,
+      "previousRank": 18,
       "rank": 19,
-      "indexScore": 2.3
+      "indexScore": 2.8
     },
     {
-      "name": "Berkcan Güven",
-      "category": "İçerik üreticisi",
+      "name": "Cüneyt Özdemir",
+      "category": "Gazeteci",
       "count24h": 2,
-      "previous24h": 6,
-      "headline": "Berkcan Güven'den Arda Güler'e mesaj: Aldığı yanıt gündem oldu - Kıbrıs Türk Haber",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGtoVlljOTR0endvSTVXOFpnRXlIOVJPdWFNR1FlMmtleTdDX2thSS1sZXd0XzR0VldGYXozVnNwcXQ2U012MXlJc1g1MlB0dmlFUDYwcTZzazFvTXBObnJxdTl6Yk96ZDJjSkx5N2VXaG12bm0yZWNRYjI4UklNNVlJWDh6WEFhY2FWTGxQQQ?oc=5",
+      "previous24h": 4,
+      "headline": "Cüneyt Özdemir ile evli olan Zeynep İnanoğlu kimdir? Aslen nereli ve serveti biliniyor mu? - Son Mühür Haber",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmplR1VLdmVpMUxhQjJkazl5WWRoTHZ4bi1wZVpYMmJINUstZHRiYll5QkRlVS1LM2owMWZ6RENGNlJFQ3FKckk1aUNtM3ZMZlhsVXQxZVE3T3ZROVJkbElVS1FZSVdnbFo1eWREVXVfbzJ5VjNXOEhvZDZxY1Q5U094bXIxY0J3cXdhRlR3bFRsUWluUml1aXZ1WkN5dFp5ZnQ1cjVKbndfNW9NYVZOQU9Tdw?oc=5",
       "articles": [
         {
-          "title": "Berkcan Güven'den Arda Güler'e mesaj: Aldığı yanıt gündem oldu - Kıbrıs Türk Haber",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGtoVlljOTR0endvSTVXOFpnRXlIOVJPdWFNR1FlMmtleTdDX2thSS1sZXd0XzR0VldGYXozVnNwcXQ2U012MXlJc1g1MlB0dmlFUDYwcTZzazFvTXBObnJxdTl6Yk96ZDJjSkx5N2VXaG12bm0yZWNRYjI4UklNNVlJWDh6WEFhY2FWTGxQQQ?oc=5"
+          "title": "Cüneyt Özdemir ile evli olan Zeynep İnanoğlu kimdir? Aslen nereli ve serveti biliniyor mu? - Son Mühür Haber",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmplR1VLdmVpMUxhQjJkazl5WWRoTHZ4bi1wZVpYMmJINUstZHRiYll5QkRlVS1LM2owMWZ6RENGNlJFQ3FKckk1aUNtM3ZMZlhsVXQxZVE3T3ZROVJkbElVS1FZSVdnbFo1eWREVXVfbzJ5VjNXOEhvZDZxY1Q5U094bXIxY0J3cXdhRlR3bFRsUWluUml1aXZ1WkN5dFp5ZnQ1cjVKbndfNW9NYVZOQU9Tdw?oc=5"
         },
         {
-          "title": "Berkcan Güven'den Arda Güler itirafı! Mesajlaşmalarını anlattı - Ortadoğu Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGRfWGRqMHA0X1ZVamlfWkNUMEVLZzV2VkRUSURIVWg5MXlBVFBMUDlpX2VhT29aN0NnUGNEY2tMelcwVl9MeTVUUnlhbnF0cEhPakpXVmRwZHZYR3FRRHc0TmlsbjF4UnZTUGVtT0dON0dhUDM5MkdheG12c2NXcnZqdVJ3emt5RVNZOXJtM0NyTGl0bVh1WDBlcXhmdDFhUldnMEFmZlo?oc=5"
+          "title": "Türkiye Yurt Dışında Attığı Adımların Meyvesini mi Topluyor? — Cüneyt Özdemir - Ajans04",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbDllTWRYejhDQnc2Q3hBMnF4M1BjVkh6UlV1cXktYUlTUXl5em9lSVhtUE5LdWNGTHRlelRCWWRJcHNVc3FLRkR5dDZzWlF3d0JEZ0xESHVtUQ?oc=5"
         }
       ],
       "discovered": false,
@@ -1164,35 +1200,19 @@
       "score": 2.0,
       "history": [
         {
-          "at": "2026-12-18T09:39:34Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-18T19:46:15Z",
-          "count": 7
-        },
-        {
-          "at": "2026-12-19T00:31:26Z",
-          "count": 7
-        },
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 8
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
+          "at": "2026-12-19T19:07:27Z",
           "count": 2
         }
       ],
-      "previousRank": 11,
+      "previousRank": null,
       "rank": 20,
-      "indexScore": 2.3
+      "indexScore": 2.7
     },
     {
       "name": "Derya Uluğ",
       "category": "Müzisyen",
       "count24h": 2,
-      "previous24h": 27,
+      "previous24h": 20,
       "headline": "Derya Uluğ’dan eşiyle romantik balayı pozları - Odakgazetesi",
       "headlineUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1INFZfOXZoVnVMRkpXdnNGSHE0WElEWWxVemVFd2hMaHJvOFcwLWt2QkdRckc2amVraC1tdWg5aTY4eWlkcXJWS3N1R05PTE1fdWFBQ3BfblRjMEpLYWFoc2drRkE4TTJYVm5aSGRpRXEzUjQyekJ5T2FkamFTUQ?oc=5",
       "articles": [
@@ -1236,95 +1256,15 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 2
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 2
         }
       ],
-      "previousRank": 16,
+      "previousRank": 21,
       "rank": 21,
-      "indexScore": 2.3
-    },
-    {
-      "name": "Melis Sezen",
-      "category": "Oyuncu",
-      "count24h": 2,
-      "previous24h": 2,
-      "headline": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5",
-      "articles": [
-        {
-          "title": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5"
-        },
-        {
-          "title": "Ebru Gündeş'in konserinde anlamlı anma! Melis Sezen'den şarkı sözlü gönderme - A Haber",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3V5c1hGeUZYZjcyaUVoMVJNcHBfNmMyVVBKNXlMMmtFUmk1em5kdi1Xa2xxQm5hOFNLRThaTWJ0eEFmZUhVX20xNWZpUG5IN2pwMHVKN3VrVDJxWUdoZ2NxOS1lZWZ0WHhWTlJ3azhUaVVYZFBIY2NTTzJ2dFdER293WFZtTjI5Z2U5NQ?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 2.0,
-      "history": [
-        {
-          "at": "2026-12-18T19:46:15Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-19T00:31:26Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 2
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
-          "count": 2
-        }
-      ],
-      "previousRank": 24,
-      "rank": 22,
-      "indexScore": 2.3
-    },
-    {
-      "name": "Şevket Çoruh",
-      "category": "Oyuncu",
-      "count24h": 2,
-      "previous24h": 2,
-      "headline": "Şevket Çoruh ve İlker Ayrık Çine Köftesi yemeden dönmedi! - Aydın Times",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzlMSzJoamF3WFI0dVZmMGk2NU8yVm8xQzRock5SWnh4cGJCNlczRlJ2dkNHeVBkSXR0SHhuNWZ3M3UzRzJYTktZdGN1Z2doWDZCbloyZDR5SkEwLTBIOHE2ZzhIVl96LXozUlM2c09GTVFRVE5EeE82SG9tTjhfYWVreUx4N3NFTk5F?oc=5",
-      "articles": [
-        {
-          "title": "Şevket Çoruh ve İlker Ayrık Çine Köftesi yemeden dönmedi! - Aydın Times",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzlMSzJoamF3WFI0dVZmMGk2NU8yVm8xQzRock5SWnh4cGJCNlczRlJ2dkNHeVBkSXR0SHhuNWZ3M3UzRzJYTktZdGN1Z2doWDZCbloyZDR5SkEwLTBIOHE2ZzhIVl96LXozUlM2c09GTVFRVE5EeE82SG9tTjhfYWVreUx4N3NFTk5F?oc=5"
-        },
-        {
-          "title": "Aydın'a geldiler, Çine köftesini tatmadan dönmediler! Şevket Çoruh ve İlker Ayrık Efeler'de - Aydın Hedef Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcnFVaWZTcDlCUnpVaHVWaFlrTno0NGdCQmRRME9OUlc5SGMxWmVFSFVYMXlMQTczcm9ZME9EME5VN3VBdzQwb0ZyeUZ2SC1LeVZYeGhXR1ZPdExsc2NKUmZsQkNoMkVsWl82OUxRZ1NRMWQ2UzZRYTVjREpvalE4dnpYME96MzRsdTRLZkI1WVE4MG1ETTBBWVcwZEFua1U2Sl9yLWxMYklFc2ZCUmdKekg2VVRBM1gy?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 2.0,
-      "history": [
-        {
-          "at": "2026-12-18T19:46:15Z",
-          "count": 4
-        },
-        {
-          "at": "2026-12-19T00:31:26Z",
-          "count": 4
-        },
-        {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 4
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
-          "count": 2
-        }
-      ],
-      "previousRank": 18,
-      "rank": 23,
-      "indexScore": 2.3
+      "indexScore": 2.7
     },
     {
       "name": "Aleyna Tilki",
@@ -1346,23 +1286,27 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 1
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 1
         }
       ],
-      "previousRank": null,
-      "rank": 24,
-      "indexScore": 1.2
+      "previousRank": 24,
+      "rank": 22,
+      "indexScore": 1.4
     },
     {
-      "name": "Aras Bulut İynemli",
+      "name": "Haluk Bilginer",
       "category": "Oyuncu",
       "count24h": 1,
       "previous24h": 0,
-      "headline": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5",
+      "headline": "Türk sineması mı, Türkiye sineması mı? Bülent Ersoy tartışmaya dahil oldu! Haluk Bilginer'e ne dedi? - Magazin Burada",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNFp0Zm83MUViR213LTNNRWduZnpKcEw2MGpDT3YwU1diNVR2YmVIbkhoYm0yQzIxZWJhZmtzenh3ZllhTFA1ZVpkbzZQVGFjYzFpeTl3REl1NG5rdGdEZVlMVTRQNHVnVS1kcHZ1cENNUDAtYkIzMGY5MzlxOUgxM1F6YVQ0OEY5NU5nWmdjdVp3ZmpnSzVtajZjWW1LeTZDdkNCcVBYTHR3TVJUTDc4d1RRQnZrYWx3WWlDY0Q2UQ?oc=5",
       "articles": [
         {
-          "title": "Aralarında Aras Bulut İynemli, Melis Sezen, Nilperi Şahinkaya da var... Ünlülere yönelik uyuşturucu soruşturması: 8 isme takipsizlik kararı! - Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcDBEMjJCX3llQUt3S0dkUFlqMklwMXZzTDBONzV3REtmVzlxS2ExYzdWRHpLcUxxcGNKZ2dxM1poVHE3Ym9hX3phdmZ4SkNHa28zNGJHRXlmdUF4S1hVemxtQzhLVjloeDgxbnJkakZDMmpkOHk5dEFreFJXX0llTi02MnlJYmRaWks3RlRiUEt4NnV5eWdnYU5HTHlkTFlITUs5X3hRMnlrQ0hUX29OMW9GNklOckQ1NngzY0hOOEJycDc3SC1nWGRxb1NFc0EzZ2xHTG9YRnh1UFVKTjVldS1XNjdhTWg3OERNRlhDWmpfYVlyMU0zUEV3aTFZY1ctQzNaemlEdE8xcmM?oc=5"
+          "title": "Türk sineması mı, Türkiye sineması mı? Bülent Ersoy tartışmaya dahil oldu! Haluk Bilginer'e ne dedi? - Magazin Burada",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNFp0Zm83MUViR213LTNNRWduZnpKcEw2MGpDT3YwU1diNVR2YmVIbkhoYm0yQzIxZWJhZmtzenh3ZllhTFA1ZVpkbzZQVGFjYzFpeTl3REl1NG5rdGdEZVlMVTRQNHVnVS1kcHZ1cENNUDAtYkIzMGY5MzlxOUgxM1F6YVQ0OEY5NU5nWmdjdVp3ZmpnSzVtajZjWW1LeTZDdkNCcVBYTHR3TVJUTDc4d1RRQnZrYWx3WWlDY0Q2UQ?oc=5"
         }
       ],
       "discovered": false,
@@ -1370,30 +1314,30 @@
       "score": 1.02,
       "history": [
         {
-          "at": "2026-12-19T15:03:06Z",
+          "at": "2026-12-19T19:07:27Z",
           "count": 1
         }
       ],
       "previousRank": null,
-      "rank": 25,
-      "indexScore": 1.2
+      "rank": 23,
+      "indexScore": 1.4
     },
     {
-      "name": "Berke Özer",
-      "category": "Sporcu",
+      "name": "Afra Saraçoğlu",
+      "category": "Oyuncu",
       "count24h": 1,
-      "previous24h": 0,
-      "headline": "UEFA Şampiyonlar Ligi’nin en değerli 25 kalecisi! Berke Özer ve Uğurcan Çakır damgası - Sabah",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1dsUTlUN09JT2NnZmJuXzk3Q3VGR055YXJfVE1KR1h2QjZpMDY1YUxaQlBtNTk3WEFnX0taN21fTXJnTF9NMFlLMVVBb18wV0ZoZW14UU5GMklGWlZUeWttcVQzdE9IUTlCVTQzWDlNdV8tSVppRl9IVlBSTzRyTzhGaGh3OUFvejJPUjJrN3RoU1ZmcjhsM3RkUmhhdzQzYTVHWDNmak9veGNVX0pHY0hHZ2pzZUlyRElhVVNXaTZDal9y0gHHAUFVX3lxTE4zajBLcHNwNGZHcXVOaUszc1hzbnpzeGpNNkZ0SUxXWkFGY1JGYjN5ank4c2hYaUhnbWtFaVNGUWVOZ1JYM1p1d3F3ZzRtSjV0Zi1RZ3JicWF6UzRpOHFmcm9FQ293YXBrV1A4S2c0ZDlfUjdqbjBTYXJ6NGZyVjhTUkZOR2VGREVfOGhzNjI2N1Q4YXJwQ3gycXViZFR5M1lzVnVhMkxzZl9XbU9hbzZSUWJYbk9BMy1Hdjg5RHBpM190aWd6Z3M?oc=5",
+      "previous24h": 2,
+      "headline": "Toynak ayakkabı modası ünlüleri sardı! Afra Saraçoğlu ve Ozan Tufan da akıma katıldı - Bursada Bugün",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGlvMS1vMEU3RnFCZ2dCVTdhdWhLcWZMUlZIamZITEZrVkZhYkJ3Z2hJMkk4Um5sbmg5dVRyVkFGYWRJZVJoZ3RmblNTNkxSR0RKbXRXREhwOU1ORl9YbUtoY2U5bDJxYmtWajVMZ1ZiOWU5YVZaNVpwbHNtcUM1VnV6Q2VyVG9JVnJxWlR0S0xDcWwtMXFmRlJDSkl1NVhGZkZoWW45LW5QVXBrdTFPSy04ekpFWHRTV0llWlBkRW5QTjc0Wi0tNzZUMNIBzgFBVV95cUxQNng4d3FuZlp5SC1YMGhkWDdXWUJ1eTNUaXhJalRETWR4bWJsVkJYQUtZaWxLNy1mTmJlVkw4X1RyNWNyd285ZE5rc3lUM2Q1ek5fOW11bFNQODkzT1hheGpDSFp5a1piX3J6Uk1DVXdnRVR1N2lyZkZReDVfSEtvLWpxVXlTWUFTeGk5Rk4wMi1vNU5NQ0luNnB4ZEN4cDMteVJ4VWpPVE5DSTFuREI5LWdnNmJmQWRMMTJtTUYxc2hUbHM4OTZyT0dUNklGQQ?oc=5",
       "articles": [
         {
-          "title": "UEFA Şampiyonlar Ligi’nin en değerli 25 kalecisi! Berke Özer ve Uğurcan Çakır damgası - Sabah",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1dsUTlUN09JT2NnZmJuXzk3Q3VGR055YXJfVE1KR1h2QjZpMDY1YUxaQlBtNTk3WEFnX0taN21fTXJnTF9NMFlLMVVBb18wV0ZoZW14UU5GMklGWlZUeWttcVQzdE9IUTlCVTQzWDlNdV8tSVppRl9IVlBSTzRyTzhGaGh3OUFvejJPUjJrN3RoU1ZmcjhsM3RkUmhhdzQzYTVHWDNmak9veGNVX0pHY0hHZ2pzZUlyRElhVVNXaTZDal9y0gHHAUFVX3lxTE4zajBLcHNwNGZHcXVOaUszc1hzbnpzeGpNNkZ0SUxXWkFGY1JGYjN5ank4c2hYaUhnbWtFaVNGUWVOZ1JYM1p1d3F3ZzRtSjV0Zi1RZ3JicWF6UzRpOHFmcm9FQ293YXBrV1A4S2c0ZDlfUjdqbjBTYXJ6NGZyVjhTUkZOR2VGREVfOGhzNjI2N1Q4YXJwQ3gycXViZFR5M1lzVnVhMkxzZl9XbU9hbzZSUWJYbk9BMy1Hdjg5RHBpM190aWd6Z3M?oc=5"
+          "title": "Toynak ayakkabı modası ünlüleri sardı! Afra Saraçoğlu ve Ozan Tufan da akıma katıldı - Bursada Bugün",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGlvMS1vMEU3RnFCZ2dCVTdhdWhLcWZMUlZIamZITEZrVkZhYkJ3Z2hJMkk4Um5sbmg5dVRyVkFGYWRJZVJoZ3RmblNTNkxSR0RKbXRXREhwOU1ORl9YbUtoY2U5bDJxYmtWajVMZ1ZiOWU5YVZaNVpwbHNtcUM1VnV6Q2VyVG9JVnJxWlR0S0xDcWwtMXFmRlJDSkl1NVhGZkZoWW45LW5QVXBrdTFPSy04ekpFWHRTV0llWlBkRW5QTjc0Wi0tNzZUMNIBzgFBVV95cUxQNng4d3FuZlp5SC1YMGhkWDdXWUJ1eTNUaXhJalRETWR4bWJsVkJYQUtZaWxLNy1mTmJlVkw4X1RyNWNyd285ZE5rc3lUM2Q1ek5fOW11bFNQODkzT1hheGpDSFp5a1piX3J6Uk1DVXdnRVR1N2lyZkZReDVfSEtvLWpxVXlTWUFTeGk5Rk4wMi1vNU5NQ0luNnB4ZEN4cDMteVJ4VWpPVE5DSTFuREI5LWdnNmJmQWRMMTJtTUYxc2hUbHM4OTZyT0dUNklGQQ?oc=5"
         }
       ],
       "discovered": false,
       "googleTrending": false,
-      "score": 1.02,
+      "score": 1.0,
       "history": [
         {
           "at": "2026-12-18T19:46:15Z",
@@ -1405,56 +1349,26 @@
         },
         {
           "at": "2026-12-19T09:15:43Z",
-          "count": 1
+          "count": 2
         },
         {
           "at": "2026-12-19T15:03:06Z",
-          "count": 1
-        }
-      ],
-      "previousRank": 26,
-      "rank": 26,
-      "indexScore": 1.2
-    },
-    {
-      "name": "Demet Özdemir",
-      "category": "Oyuncu",
-      "count24h": 1,
-      "previous24h": 0,
-      "headline": "Demet Özdemir ve Kerem Bürsin'li Grand Maison Dizisine 6 Yeni İsim! - Onedio",
-      "headlineUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM08wcXNIbFJZZzN4NXlDdXE2RDZSTGwxUTF5VVFqcWRRdkxzWi1NVFMxUFcxZTR1S05JUGVSbmZvZVFpY3pBS0JnV3U0OGMzUlo1MjF0RlJ6MHppSXNqVDQ2VHdqMlloU09ERms4bGgwQWwxUU5WNGlpQ2trWlhyeHZ6eEVUcUNWQUJHLU1GNzRaU2Y1Q2lkWG4xWUw1YVR4?oc=5",
-      "articles": [
-        {
-          "title": "Demet Özdemir ve Kerem Bürsin'li Grand Maison Dizisine 6 Yeni İsim! - Onedio",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM08wcXNIbFJZZzN4NXlDdXE2RDZSTGwxUTF5VVFqcWRRdkxzWi1NVFMxUFcxZTR1S05JUGVSbmZvZVFpY3pBS0JnV3U0OGMzUlo1MjF0RlJ6MHppSXNqVDQ2VHdqMlloU09ERms4bGgwQWwxUU5WNGlpQ2trWlhyeHZ6eEVUcUNWQUJHLU1GNzRaU2Y1Q2lkWG4xWUw1YVR4?oc=5"
-        }
-      ],
-      "discovered": false,
-      "googleTrending": false,
-      "score": 1.02,
-      "history": [
-        {
-          "at": "2026-12-19T00:31:26Z",
-          "count": 1
+          "count": 3
         },
         {
-          "at": "2026-12-19T09:15:43Z",
-          "count": 1
-        },
-        {
-          "at": "2026-12-19T15:03:06Z",
+          "at": "2026-12-19T19:07:27Z",
           "count": 1
         }
       ],
-      "previousRank": 27,
-      "rank": 27,
-      "indexScore": 1.2
+      "previousRank": 13,
+      "rank": 24,
+      "indexScore": 1.4
     },
     {
       "name": "Ajda Pekkan",
       "category": "Müzisyen",
       "count24h": 1,
-      "previous24h": 16,
+      "previous24h": 9,
       "headline": "Ajda Pekkan yeni şarkısı Kalbim Senin öncesi saçlarını kısacık kestirdi - Yeni Birlik",
       "headlineUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWJKcFBoaHhvUjA3bU5LdEtaVG12T0VlWDd6VXFvdHVTMDRfYTZ5cm1EOEUwVElDa0pIM3pDZkpudzFVbFBwXzdVV2RaNmd0Sm1kRVJFQlBmWTNzOUs5elpPUE9nQ1ZvQVZSNVBITlU5RHMzSE9jQ0xlVDA0WEhjMFRNcVhjZlNKZy1jMDA0WnBCdXhDSl9rYnRPZFJrcS1BbUZCdzZ0dGRxUFhGc3lYQ0VibzRtcTA?oc=5",
       "articles": [
@@ -1467,10 +1381,6 @@
       "googleTrending": false,
       "score": 1.0,
       "history": [
-        {
-          "at": "2026-12-16T09:30:25Z",
-          "count": 3
-        },
         {
           "at": "2026-12-16T22:38:49Z",
           "count": 1
@@ -1506,17 +1416,21 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 1
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 1
         }
       ],
-      "previousRank": 17,
-      "rank": 28,
-      "indexScore": 1.2
+      "previousRank": 28,
+      "rank": 25,
+      "indexScore": 1.4
     },
     {
       "name": "Eda Erdem",
       "category": "Sporcu",
       "count24h": 1,
-      "previous24h": 5,
+      "previous24h": 2,
       "headline": "Eda Erdem Kimdir, Kaç Yaşında, Nereli? Boyu Kaç? - Akdeniz Gerçek",
       "headlineUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkh3MDRvclRzbm5YSGVpR1JkbkFXZGVPMWpHbGtEcGRKYUtlc2psWk1ibFo5YXgyLW5YM05fRVg5NjN3Ymg4ZlFkZXc5SzAyR3oyeEI2LWhKTlhJal9TV01wc2kzc2IwTXFsN05qVk5kTF9yanJOai1HLUlKQ21zeFNkektVUnlzWlhnWDJaU2dSdzg?oc=5",
       "articles": [
@@ -1560,11 +1474,49 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 1
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 1
         }
       ],
-      "previousRank": 30,
-      "rank": 29,
-      "indexScore": 1.2
+      "previousRank": 29,
+      "rank": 26,
+      "indexScore": 1.4
+    },
+    {
+      "name": "Çağatay Ulusoy",
+      "category": "Oyuncu",
+      "count24h": 1,
+      "previous24h": 2,
+      "headline": "Aybüke Pusat kimdir, kaç yaşında, nereli? Dizileri, eğitimi ve Çağatay Ulusoy ile Eşref Tek projesi - Milli Gazete",
+      "headlineUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3RUczc4MS1pbkR5dGN1bm9TcE5OUmR0X2FJQ21vQUFHcEVPWnBndTh2X1d3ajgweGpaNW41U2MyYlZmcVRUTDBKdEwyN2FRdzlNWGhnU2FoY2YyYnRrSkY5V2t3Y0ZJSVZHRDVOckxGOFNYR1gtdExwMzRfMWNBQ3NGdWwzenJmUjc0ZVl0T2tSSjhhSzFVdG45em9RVG45VnlUbGg1ZUJ3SGZMejVxQ2p2dlZUOTR3aEVWMU5YYnlHcVN6?oc=5",
+      "articles": [
+        {
+          "title": "Aybüke Pusat kimdir, kaç yaşında, nereli? Dizileri, eğitimi ve Çağatay Ulusoy ile Eşref Tek projesi - Milli Gazete",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3RUczc4MS1pbkR5dGN1bm9TcE5OUmR0X2FJQ21vQUFHcEVPWnBndTh2X1d3ajgweGpaNW41U2MyYlZmcVRUTDBKdEwyN2FRdzlNWGhnU2FoY2YyYnRrSkY5V2t3Y0ZJSVZHRDVOckxGOFNYR1gtdExwMzRfMWNBQ3NGdWwzenJmUjc0ZVl0T2tSSjhhSzFVdG45em9RVG45VnlUbGg1ZUJ3SGZMejVxQ2p2dlZUOTR3aEVWMU5YYnlHcVN6?oc=5"
+        }
+      ],
+      "discovered": false,
+      "googleTrending": false,
+      "score": 1.0,
+      "history": [
+        {
+          "at": "2026-12-19T09:15:43Z",
+          "count": 1
+        },
+        {
+          "at": "2026-12-19T15:03:06Z",
+          "count": 2
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 1
+        }
+      ],
+      "previousRank": 19,
+      "rank": 27,
+      "indexScore": 1.4
     },
     {
       "name": "İbrahim Tatlıses",
@@ -1610,11 +1562,15 @@
         {
           "at": "2026-12-19T15:03:06Z",
           "count": 1
+        },
+        {
+          "at": "2026-12-19T19:07:27Z",
+          "count": 1
         }
       ],
-      "previousRank": 22,
-      "rank": 30,
-      "indexScore": 1.2
+      "previousRank": 30,
+      "rank": 28,
+      "indexScore": 1.4
     }
   ]
 }
